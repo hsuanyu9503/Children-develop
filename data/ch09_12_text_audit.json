@@ -1,0 +1,42 @@
+[
+  {
+    "chapter": "9",
+    "version": "v2.3.1",
+    "sourceUrl": "https://app.notion.com/p/43037ba9671481d9bff2f4222f9245ec",
+    "units": 7,
+    "sections": 32,
+    "tables": 33,
+    "nestedToggleCount": 39,
+    "sourceToggleCount": 1
+  },
+  {
+    "chapter": "10",
+    "version": "v1.0.1",
+    "sourceUrl": "https://app.notion.com/p/43e37ba96714814981c7fb35dde64aa9",
+    "units": 6,
+    "sections": 29,
+    "tables": 23,
+    "nestedToggleCount": 16,
+    "sourceToggleCount": 1
+  },
+  {
+    "chapter": "11",
+    "version": "v1.0.1",
+    "sourceUrl": "https://app.notion.com/p/43f37ba967148103a2cbdd4cb844bd34",
+    "units": 6,
+    "sections": 29,
+    "tables": 31,
+    "nestedToggleCount": 16,
+    "sourceToggleCount": 1
+  },
+  {
+    "chapter": "12",
+    "version": "v1.0.1",
+    "sourceUrl": "https://app.notion.com/p/43f37ba96714812c8ecfd231b55ecb24",
+    "units": 6,
+    "sections": 24,
+    "tables": 35,
+    "nestedToggleCount": 33,
+    "sourceToggleCount": 1
+  }
+]
