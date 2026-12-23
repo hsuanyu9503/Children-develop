@@ -312,9 +312,10 @@ body{font-size:15px;line-height:1.75}
 .rich-body li+li {margin-top:4px;}
 .rich-body a {color:var(--accent-deep);text-decoration:underline;text-underline-offset:3px;}
 .rich-table-scroll {overflow-x:auto;max-width:100%;margin:14px 0 18px;border:1px solid var(--line);border-radius:12px;}
-.rich-body table {border-collapse:collapse;width:100%;min-width:460px;font-size:14px;line-height:1.65;}
+.rich-body table {border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;}
 .rich-body th,.rich-body td {text-align:left;vertical-align:top;padding:10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:88px;}
 .rich-body th {background:var(--surface2);color:var(--ink);font-weight:750;}
+.rich-body .nb,.ans-table .nb {word-break:keep-all;overflow-wrap:break-word;}
 .rich-body tr:last-child td {border-bottom:0;}
 .rich-body th:last-child,.rich-body td:last-child {border-right:0;}
 .rich-body tbody tr:nth-child(even) {background:var(--surface2);}
@@ -324,10 +325,16 @@ body{font-size:15px;line-height:1.75}
 .rich-note-bottom {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:18px;padding-top:10px;border-top:1px solid var(--line);}
 .rich-search-result {color:var(--muted);margin:16px 0 20px;}
 @media(max-width:600px){.rich-toc>div{grid-template-columns:1fr}.rich-note-top{padding-right:9px}.rich-body,.rich-intro.rich-body,.rich-source.rich-body{padding:14px;font-size:14px}.rich-note-title{gap:8px;font-size:14px}.rich-unit-head h2{font-size:16px}.rich-fold-body{padding:12px}.rich-num{min-width:40px}.rich-body table{font-size:13px}}
+/* 表格放不下時才顯示滑動提示（markScroll 判斷）。 */
+.can-scroll::before{content:"左右滑動看完整表格 →";display:block;position:sticky;left:0;width:max-content;padding:6px 10px;font-size:11px;color:var(--muted)}
+@media(min-width:601px) and (max-width:1150px){.rich-body :is(th,td){padding:9px 8px;min-width:76px}}
+@media(max-width:600px){.ans-table table{font-size:13px}.ans-table :is(th,td){padding:7px 6px;min-width:4.5em}}
+@media(max-width:380px){.ans-table table{font-size:12px}}
+.tight :is(th,td){overflow-wrap:anywhere!important}
 /* 手機表格：三欄以內自動換行；四欄以上可滑動，並固定第一欄。 */
 @media(max-width:600px){.rich-body table:not(:has(tr>:nth-child(4))){min-width:0}.rich-body table:not(:has(tr>:nth-child(4))) :is(th,td){min-width:62px;padding:8px 7px;overflow-wrap:break-word}
 @media(max-width:380px){.rich-body table:not(:has(tr>:nth-child(4))){font-size:12px}.rich-body table:not(:has(tr>:nth-child(4))) :is(th,td){padding:8px 5px}}
-.rich-table-scroll:has(tr>:nth-child(4))::before,.ans-table:has(tr>:nth-child(4))::before{content:"左右滑動看完整表格 →";display:block;position:sticky;left:0;width:max-content;padding:6px 10px;font-size:11px;color:var(--muted)}
+.rich-body tr:has(>:nth-child(4))>*{min-width:112px}
 .rich-body tr:has(>:nth-child(4))>:first-child:not([rowspan]){position:sticky;left:0;z-index:1;max-width:140px;background:var(--surface2);box-shadow:1px 0 0 var(--line)}}
 
 </style>
@@ -357,7 +364,7 @@ body{font-size:15px;line-height:1.75}
   <div class="top-actions"><span class="top-pill">11 CHAPTER GROUPS</span><button id="themeToggle" class="icon-btn" aria-label="切換深淺色">◐</button></div>
 </header>
 <main id="page" tabindex="-1" aria-live="polite"></main>
-<footer class="foot"><span>兒童發展 · 全範圍複習版 v2.31.0</span><span>依課堂教材與歷屆試題整理</span></footer>
+<footer class="foot"><span>兒童發展 · 全範圍複習版 v2.31.1</span><span>依課堂教材與歷屆試題整理</span></footer>
 </div></div>
 <div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
 <script>
@@ -401,7 +408,8 @@ const essayNotes=q=>[...new Set([q.noteId,...(q.relatedNotes||[])].filter(Boolea
 const essaysForNote=id=>E.filter(q=>essayNotes(q).includes(id));
 const eligibleEssays=()=>(state.essayNote?essaysForNote(state.essayNote):E.filter(q=>withinScope(q))).filter(q=>!state.essayAnswered||q.answer);
 const md=t=>e(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/。(?=\d\. )/g,'。<br>');
-function essayAnswer(q){const a=q.answer;if(!a)return'';return `<details class="analysis-fold essay-answer"><summary>看參考答案（先寫完再對照）</summary><div class="infostrip" style="margin:10px 0 6px"><div class="source-mini">自編參考答案，非官方答案或評分標準；其他合理答案也可能得分。</div>${a.sections.map(s=>`<h4>${md(s.title)}</h4>${s.points?`<ul>${s.points.map(x=>`<li>${md(x)}</li>`).join('')}</ul>`:''}${s.table?`<div class="ans-table"><table><thead><tr>${s.table.head.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`:''}`).join('')}${a.tips.length?`<h4>作答提醒</h4><ul>${a.tips.map(x=>`<li>${md(x)}</li>`).join('')}</ul>`:''}</div></details>`}
+function keepShort(html){const longest=t=>Math.max(0,...t.split(/[\s、，。；：（）「」『』／/·｜？！…—\-()&＋=＝→×～~]+/).map(r=>[...r].reduce((n,c)=>n+(c.charCodeAt(0)<256?.55:1),0)));return html.replace(/<tr\b[\s\S]*?<\/tr>/g,tr=>{let i=0;return tr.replace(/<(t[dh])\b([^>]*)>([\s\S]*?)<\/\1>/g,(m,tag,attr,inner)=>{const first=i++===0,t=inner.replace(/<br\s*\/?>/g,' ').replace(/<[^>]+>/g,'').replace(/&[a-z]+;/g,' ').trim();return longest(t)<=(first||tag==='th'?8:6)&&(first||tag==='th'||t.length<=12)&&!/\bclass=/.test(attr)?`<${tag} class="nb"${attr}>${inner.replace(/^((?:<[^>]+>)*(?:\d+\.|[①-⑳]))\s+/,'$1&nbsp;')}</${tag}>`:m})})}
+function essayAnswer(q){const a=q.answer;if(!a)return'';return `<details class="analysis-fold essay-answer"><summary>看參考答案（先寫完再對照）</summary><div class="infostrip" style="margin:10px 0 6px"><div class="source-mini">自編參考答案，非官方答案或評分標準；其他合理答案也可能得分。</div>${a.sections.map(s=>`<h4>${md(s.title)}</h4>${s.points?`<ul>${s.points.map(x=>`<li>${md(x)}</li>`).join('')}</ul>`:''}${s.table?`<div class="ans-table">${keepShort(`<table><thead><tr>${s.table.head.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table>`)}</div>`:''}`).join('')}${a.tips.length?`<h4>作答提醒</h4><ul>${a.tips.map(x=>`<li>${md(x)}</li>`).join('')}</ul>`:''}</div></details>`}
 const note=n=>N.find(x=>x.id===n);
 const allByChapter=ch=>Q.filter(x=>questionInChapter(x,ch));
 function toast(t){const n=document.createElement('div');n.className='toast';n.textContent=t;$('toastRoot').append(n);setTimeout(()=>n.remove(),3200)}
@@ -441,7 +449,7 @@ function richNoteView(){
  const c=chapter(state.chapter),subset=N.filter(n=>n.chapter===c.id);
  const term=state.noteSearch.trim().toLowerCase();
  const list=subset.filter(n=>!term||[n.section,n.title,n.bodyText,c.units.find(u=>u.id===n.unit)?.title].join(' ').toLowerCase().includes(term));
- const card=n=>{const open=state.expanded.has(n.id),read=saved.completed.includes(n.id);return `<article class="card rich-note" data-note="${e(n.id)}"><div class="rich-note-top"><button class="rich-note-title" data-act="expand" data-v="${e(n.id)}" aria-expanded="${open}" aria-controls="rich-body-${e(n.id)}"><span class="rich-num">${e(n.section)}</span><span>${e(n.title)}</span><span class="rich-chevron" aria-hidden="true">${open?'−':'+'}</span></button><button class="round-button ${read?'done':''}" data-act="markDone" data-v="${e(n.id)}" aria-label="${read?'取消已讀':'標記已讀'}：${e(n.title)}" aria-pressed="${read}">${read?'✓':'○'}</button></div>${open?`<div id="rich-body-${e(n.id)}" class="rich-body">${n.bodyHtml}<div class="rich-note-bottom">${(k=>k?`<button class="btn small" data-act="noteQuiz" data-v="${e(n.id)}">練相關題目（${k} 題） →</button>`:'')(Q.filter(q=>questionForNote(q,n.id)).length)}${(k=>k?`<button class="btn small" data-act="noteEssays" data-v="${e(n.id)}">練相關申論（${k} 題） →</button>`:'')(essaysForNote(n.id).length)}<button class="btn small ghost" data-act="markDone" data-v="${e(n.id)}">${read?'取消已讀':'標記為已讀 ✓'}</button><button class="btn small" data-act="expand" data-v="${e(n.id)}">收合內容 ↑</button></div></div>`:''}</article>`};
+ const card=n=>{const open=state.expanded.has(n.id),read=saved.completed.includes(n.id);return `<article class="card rich-note" data-note="${e(n.id)}"><div class="rich-note-top"><button class="rich-note-title" data-act="expand" data-v="${e(n.id)}" aria-expanded="${open}" aria-controls="rich-body-${e(n.id)}"><span class="rich-num">${e(n.section)}</span><span>${e(n.title)}</span><span class="rich-chevron" aria-hidden="true">${open?'−':'+'}</span></button><button class="round-button ${read?'done':''}" data-act="markDone" data-v="${e(n.id)}" aria-label="${read?'取消已讀':'標記已讀'}：${e(n.title)}" aria-pressed="${read}">${read?'✓':'○'}</button></div>${open?`<div id="rich-body-${e(n.id)}" class="rich-body">${keepShort(n.bodyHtml)}<div class="rich-note-bottom">${(k=>k?`<button class="btn small" data-act="noteQuiz" data-v="${e(n.id)}">練相關題目（${k} 題） →</button>`:'')(Q.filter(q=>questionForNote(q,n.id)).length)}${(k=>k?`<button class="btn small" data-act="noteEssays" data-v="${e(n.id)}">練相關申論（${k} 題） →</button>`:'')(essaysForNote(n.id).length)}<button class="btn small ghost" data-act="markDone" data-v="${e(n.id)}">${read?'取消已讀':'標記為已讀 ✓'}</button><button class="btn small" data-act="expand" data-v="${e(n.id)}">收合內容 ↑</button></div></div>`:''}</article>`};
  return `${pageHead('CHAPTER NOTES','章節重點筆記','完整文字筆記，展開小節可練習對應的歷屆題；第九至十二章的圖片將另行整合。')}
  <div class="toolbar"><div class="tabs">${NOTE_TABS.map(x=>chip(x.label,x.id===state.chapter,'setChapter',x.id)).join('')}</div><div class="searchbar"><input id="noteSearch" class="search-input" type="search" placeholder="搜尋小節編號、學者、概念…" value="${e(state.noteSearch)}" aria-label="搜尋章節筆記"></div></div>
  <div class="info-header rich-header"><div class="info-icon">${e(c.icon)}</div><div><div class="caps">${e(c.label)} · ${e(c.textVersion)}</div><h2>${e(c.title)}</h2><p>${c.units.length} 個單元 · ${subset.length} 個小節 · 已讀 ${doneCount(c.id)} / ${subset.length}</p></div></div>
@@ -571,6 +579,8 @@ function settings(){const total=Object.values(saved.attempts).flat().length;retu
 <div class="setting-item"><div><strong>深色顯示模式</strong><p>切換護眼閱讀配色。</p></div><button class="btn" data-act="toggleTheme">${saved.theme==='dark'?'切回淺色':'使用深色'}</button></div>
 <div class="setting-item"><div><strong>清除學習紀錄</strong><p>移除已讀狀態、答題歷程、收藏及申論草稿；圖片另外保存在裝置資料庫。</p></div><button class="btn danger" data-act="clear">清除紀錄</button></div></div>
 <div class="section-head"><h2>本版資料說明</h2></div><div class="infostrip">章節筆記：${N.length} 則筆記／小節；第一至第五章延續課堂教材，第六章 16 張、第七章 16 張、第八章 31 張圖卡皆已建立文字重點。第八章霸凌與性平相關規範已對照教育部現行法規（2026-10-27），日後仍須注意修法。選擇題：歷屆 ${Q.filter(x=>x.type==='past').length} 題；另有 ${Q.filter(x=>x.type==='course').length} 題課堂自編練習。申論與綜合題：歷屆 ${E.length} 題。第九至十二章完整文字筆記已上架，歷屆選擇題已依考點對照各章或延伸考點；申論題已全部附思考方向與自編參考答案；第九至十二章圖片尚未完成。歷屆答案已與官方選擇題參考答案配對；試題文字尚待逐題校對。圖卡：${G.length} 個索引，其中 ${G.filter(x=>x.src).length} 張已內建於網站，其餘待後續上傳整理。</div>`}
+function markScroll(){const all=[...document.querySelectorAll('.rich-table-scroll,.ans-table')],over=s=>s.scrollWidth>s.clientWidth+1;all.forEach(s=>s.classList.remove('tight'));all.filter(s=>over(s)&&!s.querySelector('tr>:nth-child(4)')).forEach(s=>s.classList.add('tight'));const t=all.map(s=>[s,over(s)]);t.forEach(([s,v])=>s.classList.toggle('can-scroll',v))}
+addEventListener('resize',markScroll);document.addEventListener('toggle',markScroll,true);new MutationObserver(markScroll).observe($('page'),{childList:true});
 function render(){switch(state.page){case'dashboard':$('page').innerHTML=dashboard();break;case'notes':$('page').innerHTML=noteView();break;case'gallery':$('page').innerHTML=gallery();bindGalleryImages();break;case'quiz':$('page').innerHTML=renderQuiz();break;case'mistakes':$('page').innerHTML=mistakes();break;case'essays':$('page').innerHTML=essayView();break;case'settings':$('page').innerHTML=settings();break}document.title=keyTitles[state.page]+'｜兒童發展・全範圍複習站';saveSession()}
 function startQuiz(list){let arr=list||eligibleQuiz();if(!arr.length){toast('這個範圍目前沒有可練習的選擇題，請調整章節、延伸考點或考點主題。');return;}if(!list){for(let i=arr.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]];}arr=arr.slice(0,state.quizCount===999?999:state.quizCount);}state.quiz=[...arr];state.quizSelected={};state.quizIdx=0;state.quizFinal=false;state.page='quiz';nav('quiz')}
 
