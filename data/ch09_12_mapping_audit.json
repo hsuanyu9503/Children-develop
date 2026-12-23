@@ -1,0 +1,1251 @@
+{
+  "summary": {
+    "date": "2026-12-23",
+    "questions": 166,
+    "byChapter": {
+      "2": 2,
+      "8": 1,
+      "9": 51,
+      "10": 7,
+      "11": 11,
+      "12": 1,
+      "T1": 54,
+      "T2": 22,
+      "T3": 17
+    },
+    "note": "由考點與筆記內容對照，未改動題幹、選項與官方答案；review 欄為建議人工複核。"
+  },
+  "topics": {
+    "T1": "輔導、諮商與評估",
+    "T2": "學習動機與班級經營",
+    "T3": "特殊需求與適應困難"
+  },
+  "items": [
+    {
+      "id": "106-MC-01",
+      "chapter": "9",
+      "noteId": "9-s5.3",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "106-MC-06",
+      "chapter": "9",
+      "noteId": "9-s4.1",
+      "relatedNotes": [],
+      "answer": "B",
+      "review": "專家與生手的記憶差異，筆記只涵蓋短期記憶概念"
+    },
+    {
+      "id": "106-MC-07",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "106-MC-09",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "106-MC-10",
+      "chapter": "11",
+      "noteId": "11-s3.5",
+      "relatedNotes": [
+        "9-s4.4"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "106-MC-11",
+      "chapter": "9",
+      "noteId": "9-s4.1",
+      "relatedNotes": [
+        "9-s4.2"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "106-MC-14",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "106-MC-15",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "106-MC-16",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "106-MC-18",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [
+        "2-06"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "106-MC-19",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "106-MC-22",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "106-MC-23",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "106-MC-24",
+      "chapter": "9",
+      "noteId": "9-s5.5",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "106-MC-25",
+      "chapter": "9",
+      "noteId": "9-s4.4",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "106-MC-27",
+      "chapter": "10",
+      "noteId": "10-s4.1",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "106-MC-29",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "106-MC-30",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1081-MC-01",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1081-MC-02",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "C",
+      "review": "筆記說明創造力與擴散思考，未談教學方法"
+    },
+    {
+      "id": "1081-MC-04",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "1081-MC-05",
+      "chapter": "10",
+      "noteId": "10-s5.1",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "1081-MC-10",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "1081-MC-12",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "1081-MC-16",
+      "chapter": "9",
+      "noteId": "9-s3.3",
+      "relatedNotes": [
+        "11-s4.2"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "1081-MC-17",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1081-MC-20",
+      "chapter": "9",
+      "noteId": "9-s3.3",
+      "relatedNotes": [
+        "11-s4.2"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "1081-MC-22",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "1081-MC-23",
+      "chapter": "11",
+      "noteId": "11-s6.4",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1081-MC-24",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "1081-MC-27",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "1081-MC-28",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [
+        "2-12"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "1081-MC-29",
+      "chapter": "10",
+      "noteId": "10-s1.4",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "1082-MC-01",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "1082-MC-06",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "1082-MC-07",
+      "chapter": "9",
+      "noteId": "9-s5.5",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1082-MC-09",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "1082-MC-13",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [
+        "2-06"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "1082-MC-14",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1082-MC-15",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "1082-MC-16",
+      "chapter": "10",
+      "noteId": "10-s5.1",
+      "relatedNotes": [],
+      "answer": "A",
+      "review": "題目用語為行為規範障礙，筆記為行為疾患（CD）"
+    },
+    {
+      "id": "1082-MC-17",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "1082-MC-21",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1082-MC-24",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "1082-MC-26",
+      "chapter": "9",
+      "noteId": "9-s3.3",
+      "relatedNotes": [
+        "11-s4.2"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "1082-MC-27",
+      "chapter": "9",
+      "noteId": "9-s4.3",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "1082-MC-28",
+      "chapter": "9",
+      "noteId": "9-s4.3",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "1082-MC-29",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "1082-MC-30",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [
+        "2-12"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "109-MC-01",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "109-MC-02",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "109-MC-04",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "109-MC-06",
+      "chapter": "9",
+      "noteId": "9-s4.4",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "109-MC-07",
+      "chapter": "9",
+      "noteId": "9-s4.5",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "109-MC-09",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B",
+      "review": "多元評量不在現有章節，暫歸 T2"
+    },
+    {
+      "id": "109-MC-12",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "109-MC-14",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "109-MC-16",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "109-MC-17",
+      "chapter": "9",
+      "noteId": "9-s3.3",
+      "relatedNotes": [
+        "11-s4.2"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "109-MC-18",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "109-MC-19",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "109-MC-22",
+      "chapter": "10",
+      "noteId": "10-s3.2",
+      "relatedNotes": [],
+      "answer": "D",
+      "review": "題目考角色取替，10-s3.2 以友誼階段說明西爾曼觀點，僅部分相符"
+    },
+    {
+      "id": "109-MC-25",
+      "chapter": "8",
+      "noteId": "8-24",
+      "relatedNotes": [],
+      "answer": "D",
+      "review": "由情緒失控與攻擊行為推論憤怒，連結第八章情緒調節"
+    },
+    {
+      "id": "109-MC-26",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A",
+      "review": "五大人格特質不在現有章節，暫歸 T1"
+    },
+    {
+      "id": "109-MC-29",
+      "chapter": "9",
+      "noteId": "9-s5.3",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "109-MC-30",
+      "chapter": "9",
+      "noteId": "9-s5.3",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "110-MC-01",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "110-MC-02",
+      "chapter": "9",
+      "noteId": "9-s4.1",
+      "relatedNotes": [
+        "9-s4.3"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "110-MC-03",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "110-MC-04",
+      "chapter": "9",
+      "noteId": "9-s4.5",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "110-MC-06",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "110-MC-08",
+      "chapter": "9",
+      "noteId": "9-s6.2",
+      "relatedNotes": [
+        "9-s4.4"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "110-MC-10",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "110-MC-14",
+      "chapter": "9",
+      "noteId": "9-s3.3",
+      "relatedNotes": [
+        "11-s4.2"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "110-MC-16",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "110-MC-19",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "110-MC-21",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "110-MC-22",
+      "chapter": "11",
+      "noteId": "11-s6.4",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "110-MC-23",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "110-MC-24",
+      "chapter": "9",
+      "noteId": "9-s4.4",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "110-MC-25",
+      "chapter": "9",
+      "noteId": "9-s4.4",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "111-MC-03",
+      "chapter": "9",
+      "noteId": "9-s6.1",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "111-MC-04",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "111-MC-05",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "111-MC-06",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "111-MC-09",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "111-MC-10",
+      "chapter": "9",
+      "noteId": "9-s4.4",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "111-MC-11",
+      "chapter": "9",
+      "noteId": "9-s4.4",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "111-MC-12",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "111-MC-13",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "111-MC-14",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "111-MC-16",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "111-MC-17",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "111-MC-18",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "111-MC-19",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "111-MC-21",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "111-MC-22",
+      "chapter": "11",
+      "noteId": "11-s6.4",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "111-MC-23",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "112-MC-03",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "112-MC-04",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "112-MC-05",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "112-MC-07",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "112-MC-08",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "112-MC-09",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [
+        "2-06"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "112-MC-12",
+      "chapter": "11",
+      "noteId": "11-s4.4",
+      "relatedNotes": [
+        "9-s3.3"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "112-MC-13",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "112-MC-15",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "112-MC-16",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "112-MC-17",
+      "chapter": "9",
+      "noteId": "9-s4.5",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "112-MC-19",
+      "chapter": "10",
+      "noteId": "10-s5.3",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "112-MC-20",
+      "chapter": "11",
+      "noteId": "11-s6.4",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "112-MC-21",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "112-MC-22",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "113-MC-01",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "113-MC-03",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "113-MC-04",
+      "chapter": "2",
+      "noteId": "2-12",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "113-MC-05",
+      "chapter": "11",
+      "noteId": "11-s4.2",
+      "relatedNotes": [
+        "9-s3.3"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "113-MC-09",
+      "chapter": "11",
+      "noteId": "11-s6.4",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "113-MC-10",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [
+        "2-12"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "113-MC-14",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "113-MC-15",
+      "chapter": "9",
+      "noteId": "9-s4.1",
+      "relatedNotes": [],
+      "answer": "D",
+      "review": "情節記憶在 9-s4.1 以辨析欄說明"
+    },
+    {
+      "id": "113-MC-17",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "113-MC-18",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "113-MC-19",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "113-MC-20",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "113-MC-21",
+      "chapter": "2",
+      "noteId": "2-06",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "113-MC-22",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "113-MC-24",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "113-MC-25",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "114-MC-02",
+      "chapter": "11",
+      "noteId": "11-s6.4",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "114-MC-04",
+      "chapter": "9",
+      "noteId": "9-s3.3",
+      "relatedNotes": [
+        "11-s4.2"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "114-MC-05",
+      "chapter": "10",
+      "noteId": "10-s5.6",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "114-MC-06",
+      "chapter": "9",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "114-MC-07",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "114-MC-08",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "114-MC-09",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [
+        "2-12"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "114-MC-10",
+      "chapter": "9",
+      "noteId": "9-s4.1",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "114-MC-11",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "114-MC-12",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [
+        "10-s5.6"
+      ],
+      "answer": "B",
+      "review": "災後心理支持，暫歸 T3 並連結 10-s5.6"
+    },
+    {
+      "id": "114-MC-14",
+      "chapter": "12",
+      "noteId": "12-s2.2",
+      "relatedNotes": [
+        "12-s2.5"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "114-MC-15",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "114-MC-16",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "114-MC-18",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "114-MC-20",
+      "chapter": "T3",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "114-MC-22",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [
+        "2-06"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "114-MC-23",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "114-MC-24",
+      "chapter": "9",
+      "noteId": "9-s4.2",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "114-MC-25",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "115-MC-02",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "115-MC-03",
+      "chapter": "9",
+      "noteId": "9-s4.3",
+      "relatedNotes": [
+        "9-s4.1"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "115-MC-05",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "115-MC-07",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "115-MC-08",
+      "chapter": "9",
+      "noteId": "9-s6.2",
+      "relatedNotes": [
+        "9-s4.4"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "115-MC-10",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [
+        "2-12"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "115-MC-11",
+      "chapter": "9",
+      "noteId": "9-s5.1",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "115-MC-12",
+      "chapter": "11",
+      "noteId": "11-s4.4",
+      "relatedNotes": [
+        "9-s3.3"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "115-MC-13",
+      "chapter": "9",
+      "noteId": "9-s6.2",
+      "relatedNotes": [
+        "2-10"
+      ],
+      "answer": "A",
+      "review": "考點為鷹架支持，情境為閱讀理解"
+    },
+    {
+      "id": "115-MC-14",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "115-MC-16",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "115-MC-17",
+      "chapter": "T2",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "C"
+    },
+    {
+      "id": "115-MC-18",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "115-MC-19",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "A"
+    },
+    {
+      "id": "115-MC-20",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    },
+    {
+      "id": "115-MC-23",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "115-MC-24",
+      "chapter": "11",
+      "noteId": "11-s3.5",
+      "relatedNotes": [],
+      "answer": "D"
+    },
+    {
+      "id": "115-MC-25",
+      "chapter": "T1",
+      "noteId": "",
+      "relatedNotes": [],
+      "answer": "B"
+    }
+  ]
+}

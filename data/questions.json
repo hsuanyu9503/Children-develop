@@ -1,8 +1,8 @@
 [
   {
     "id": "106-MC-01",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -22,7 +22,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "106-MC-02",
@@ -133,8 +133,8 @@
   },
   {
     "id": "106-MC-06",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -154,11 +154,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "106-MC-07",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -179,7 +179,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-08",
@@ -208,7 +208,7 @@
   },
   {
     "id": "106-MC-09",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -229,12 +229,12 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-10",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s3.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -254,12 +254,18 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s4.4"
+    ],
+    "relatedChapters": [
+      "9"
+    ]
   },
   {
     "id": "106-MC-11",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -279,7 +285,10 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s4.2"
+    ]
   },
   {
     "id": "106-MC-12",
@@ -340,7 +349,7 @@
   },
   {
     "id": "106-MC-14",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -361,11 +370,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-15",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -386,11 +395,11 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-16",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -411,7 +420,7 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "106-MC-17",
@@ -440,7 +449,7 @@
   },
   {
     "id": "106-MC-18",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -461,11 +470,14 @@
     "theme": "行為學習與班級經營",
     "concepts": "增強與制約",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-06"
+    ]
   },
   {
     "id": "106-MC-19",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -486,7 +498,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-20",
@@ -547,7 +559,7 @@
   },
   {
     "id": "106-MC-22",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -568,11 +580,11 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-23",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -593,12 +605,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-24",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -618,12 +630,12 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "106-MC-25",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -643,7 +655,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "後設認知",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "106-MC-26",
@@ -672,8 +684,8 @@
   },
   {
     "id": "106-MC-27",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "10",
+    "noteId": "10-s4.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -693,7 +705,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "106-MC-28",
@@ -722,7 +734,7 @@
   },
   {
     "id": "106-MC-29",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -743,11 +755,11 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "106-MC-30",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -768,11 +780,11 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-01",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -793,12 +805,12 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-02",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -818,7 +830,7 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1081-MC-03",
@@ -847,7 +859,7 @@
   },
   {
     "id": "1081-MC-04",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -868,12 +880,12 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-05",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "10",
+    "noteId": "10-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -893,7 +905,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1081-MC-06",
@@ -1004,7 +1016,7 @@
   },
   {
     "id": "1081-MC-10",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1025,7 +1037,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-11",
@@ -1054,7 +1066,7 @@
   },
   {
     "id": "1081-MC-12",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1075,7 +1087,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-13",
@@ -1162,8 +1174,8 @@
   },
   {
     "id": "1081-MC-16",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s3.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -1183,11 +1195,17 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "11-s4.2"
+    ],
+    "relatedChapters": [
+      "11"
+    ]
   },
   {
     "id": "1081-MC-17",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1208,7 +1226,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-18",
@@ -1262,8 +1280,8 @@
   },
   {
     "id": "1081-MC-20",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s3.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -1283,7 +1301,13 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "11-s4.2"
+    ],
+    "relatedChapters": [
+      "11"
+    ]
   },
   {
     "id": "1081-MC-21",
@@ -1319,7 +1343,7 @@
   },
   {
     "id": "1081-MC-22",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1340,12 +1364,12 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-23",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s6.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -1365,11 +1389,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1081-MC-24",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1390,7 +1414,7 @@
     "theme": "行為學習與班級經營",
     "concepts": "增強與制約",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-25",
@@ -1444,7 +1468,7 @@
   },
   {
     "id": "1081-MC-27",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1465,11 +1489,11 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "1081-MC-28",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1490,12 +1514,15 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-12"
+    ]
   },
   {
     "id": "1081-MC-29",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "10",
+    "noteId": "10-s1.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -1515,7 +1542,7 @@
     "theme": "情緒、人格與自我發展",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1081-MC-30",
@@ -1544,7 +1571,7 @@
   },
   {
     "id": "1082-MC-01",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1565,7 +1592,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-02",
@@ -1676,7 +1703,7 @@
   },
   {
     "id": "1082-MC-06",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1697,12 +1724,12 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-07",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -1722,7 +1749,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1082-MC-08",
@@ -1751,7 +1778,7 @@
   },
   {
     "id": "1082-MC-09",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1772,7 +1799,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-10",
@@ -1851,7 +1878,7 @@
   },
   {
     "id": "1082-MC-13",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1872,11 +1899,14 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "阿德勒/德萊克斯",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-06"
+    ]
   },
   {
     "id": "1082-MC-14",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1897,11 +1927,11 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-15",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1922,12 +1952,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-16",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "10",
+    "noteId": "10-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -1947,11 +1977,11 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1082-MC-17",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -1972,7 +2002,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-18",
@@ -2051,7 +2081,7 @@
   },
   {
     "id": "1082-MC-21",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2072,7 +2102,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "1082-MC-22",
@@ -2126,7 +2156,7 @@
   },
   {
     "id": "1082-MC-24",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2147,7 +2177,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-25",
@@ -2176,8 +2206,8 @@
   },
   {
     "id": "1082-MC-26",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s3.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -2197,12 +2227,18 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "11-s4.2"
+    ],
+    "relatedChapters": [
+      "11"
+    ]
   },
   {
     "id": "1082-MC-27",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -2222,12 +2258,12 @@
     "theme": "記憶與訊息處理",
     "concepts": "後設認知",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1082-MC-28",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -2247,11 +2283,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "1082-MC-29",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2272,11 +2308,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "同理/我訊息",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "1082-MC-30",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2297,11 +2333,14 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-12"
+    ]
   },
   {
     "id": "109-MC-01",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2322,11 +2361,11 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-02",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2347,7 +2386,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-03",
@@ -2376,7 +2415,7 @@
   },
   {
     "id": "109-MC-04",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2397,7 +2436,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "109-MC-05",
@@ -2426,8 +2465,8 @@
   },
   {
     "id": "109-MC-06",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -2447,12 +2486,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "後設認知",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "109-MC-07",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -2472,7 +2511,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "109-MC-08",
@@ -2501,7 +2540,7 @@
   },
   {
     "id": "109-MC-09",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2522,7 +2561,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-10",
@@ -2576,7 +2615,7 @@
   },
   {
     "id": "109-MC-12",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2597,7 +2636,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-13",
@@ -2634,7 +2673,7 @@
   },
   {
     "id": "109-MC-14",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2655,7 +2694,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-15",
@@ -2684,7 +2723,7 @@
   },
   {
     "id": "109-MC-16",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2705,12 +2744,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-17",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s3.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -2730,11 +2769,17 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "11-s4.2"
+    ],
+    "relatedChapters": [
+      "11"
+    ]
   },
   {
     "id": "109-MC-18",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2755,11 +2800,11 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-19",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2780,7 +2825,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-20",
@@ -2834,8 +2879,8 @@
   },
   {
     "id": "109-MC-22",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "10",
+    "noteId": "10-s3.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -2855,7 +2900,7 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "109-MC-23",
@@ -2916,8 +2961,8 @@
   },
   {
     "id": "109-MC-25",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "8",
+    "noteId": "8-24",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -2937,11 +2982,11 @@
     "theme": "情緒、人格與自我發展",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "109-MC-26",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -2962,7 +3007,7 @@
     "theme": "情緒、人格與自我發展",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "109-MC-27",
@@ -3016,8 +3061,8 @@
   },
   {
     "id": "109-MC-29",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -3037,12 +3082,12 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "109-MC-30",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -3062,12 +3107,12 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "110-MC-01",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3087,12 +3132,12 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "史坦伯格",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "110-MC-02",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3112,11 +3157,14 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s4.3"
+    ]
   },
   {
     "id": "110-MC-03",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3137,12 +3185,12 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "110-MC-04",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3162,7 +3210,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "110-MC-05",
@@ -3191,7 +3239,7 @@
   },
   {
     "id": "110-MC-06",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3212,7 +3260,7 @@
     "theme": "行為學習與班級經營",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "110-MC-07",
@@ -3241,8 +3289,8 @@
   },
   {
     "id": "110-MC-08",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s6.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3262,7 +3310,10 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s4.4"
+    ]
   },
   {
     "id": "110-MC-09",
@@ -3291,7 +3342,7 @@
   },
   {
     "id": "110-MC-10",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3312,7 +3363,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "同理/我訊息",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "110-MC-11",
@@ -3391,8 +3442,8 @@
   },
   {
     "id": "110-MC-14",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s3.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3412,7 +3463,13 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "11-s4.2"
+    ],
+    "relatedChapters": [
+      "11"
+    ]
   },
   {
     "id": "110-MC-15",
@@ -3441,8 +3498,8 @@
   },
   {
     "id": "110-MC-16",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3462,7 +3519,7 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "110-MC-17",
@@ -3516,7 +3573,7 @@
   },
   {
     "id": "110-MC-19",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3537,7 +3594,7 @@
     "theme": "行為學習與班級經營",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "110-MC-20",
@@ -3566,7 +3623,7 @@
   },
   {
     "id": "110-MC-21",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3587,12 +3644,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "110-MC-22",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s6.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3612,11 +3669,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "溫納",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "110-MC-23",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3637,12 +3694,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "110-MC-24",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3662,12 +3719,12 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "110-MC-25",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "110年",
@@ -3687,7 +3744,7 @@
     "theme": "學習動機與自我調整",
     "concepts": "後設認知",
     "filename": "03_110國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "111-MC-01",
@@ -3741,8 +3798,8 @@
   },
   {
     "id": "111-MC-03",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s6.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -3762,11 +3819,11 @@
     "theme": "語言與讀寫發展",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "111-MC-04",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3787,11 +3844,11 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-05",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3812,11 +3869,11 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-06",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3837,7 +3894,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-07",
@@ -3897,7 +3954,7 @@
   },
   {
     "id": "111-MC-09",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3918,12 +3975,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "同理/我訊息",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-10",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -3943,12 +4000,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "後設認知",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "111-MC-11",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -3968,11 +4025,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "111-MC-12",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -3993,12 +4050,12 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "111-MC-13",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -4018,11 +4075,11 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "史坦伯格",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "111-MC-14",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4043,7 +4100,7 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-15",
@@ -4079,7 +4136,7 @@
   },
   {
     "id": "111-MC-16",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4100,11 +4157,11 @@
     "theme": "行為學習與班級經營",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-17",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4125,11 +4182,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-18",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4150,11 +4207,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-19",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4175,7 +4232,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-20",
@@ -4204,7 +4261,7 @@
   },
   {
     "id": "111-MC-21",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4225,12 +4282,12 @@
     "theme": "語言與讀寫發展",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "111-MC-22",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s6.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -4250,11 +4307,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "溫納",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "111-MC-23",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4275,7 +4332,7 @@
     "theme": "行為學習與班級經營",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "111-MC-24",
@@ -4379,7 +4436,7 @@
   },
   {
     "id": "112-MC-03",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4400,12 +4457,12 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "112-MC-04",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -4425,12 +4482,12 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "112-MC-05",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -4450,7 +4507,7 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "史坦伯格",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "112-MC-06",
@@ -4479,7 +4536,7 @@
   },
   {
     "id": "112-MC-07",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4500,11 +4557,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "112-MC-08",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4525,11 +4582,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "同理/我訊息",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "112-MC-09",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4550,7 +4607,10 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-06"
+    ]
   },
   {
     "id": "112-MC-10",
@@ -4608,8 +4668,8 @@
   },
   {
     "id": "112-MC-12",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -4629,11 +4689,17 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s3.3"
+    ],
+    "relatedChapters": [
+      "9"
+    ]
   },
   {
     "id": "112-MC-13",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4654,7 +4720,7 @@
     "theme": "行為學習與班級經營",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "112-MC-14",
@@ -4683,7 +4749,7 @@
   },
   {
     "id": "112-MC-15",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4704,11 +4770,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "112-MC-16",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4729,12 +4795,12 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "112-MC-17",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -4754,7 +4820,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "112-MC-18",
@@ -4783,8 +4849,8 @@
   },
   {
     "id": "112-MC-19",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "10",
+    "noteId": "10-s5.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -4804,12 +4870,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "112-MC-20",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s6.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -4829,11 +4895,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "112-MC-21",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4854,11 +4920,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "112-MC-22",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -4879,7 +4945,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "112-MC-23",
@@ -4958,8 +5024,8 @@
   },
   {
     "id": "113-MC-01",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "113年",
@@ -4979,7 +5045,7 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "迦納",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "113-MC-02",
@@ -5012,7 +5078,7 @@
   },
   {
     "id": "113-MC-03",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5033,12 +5099,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "113-MC-04",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "2",
+    "noteId": "2-12",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "113年",
@@ -5058,12 +5124,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "馬斯洛",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "113-MC-05",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s4.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "113年",
@@ -5083,7 +5149,13 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s3.3"
+    ],
+    "relatedChapters": [
+      "9"
+    ]
   },
   {
     "id": "113-MC-06",
@@ -5170,8 +5242,8 @@
   },
   {
     "id": "113-MC-09",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s6.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "113年",
@@ -5191,11 +5263,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "113-MC-10",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5216,7 +5288,10 @@
     "theme": "行為學習與班級經營",
     "concepts": "阿德勒/德萊克斯",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-12"
+    ]
   },
   {
     "id": "113-MC-11",
@@ -5302,7 +5377,7 @@
   },
   {
     "id": "113-MC-14",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5323,12 +5398,12 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "113-MC-15",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "113年",
@@ -5348,7 +5423,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "113-MC-16",
@@ -5377,7 +5452,7 @@
   },
   {
     "id": "113-MC-17",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5398,11 +5473,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "113-MC-18",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5423,11 +5498,11 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "113-MC-19",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5448,11 +5523,11 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "個別化教育計畫",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "113-MC-20",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5473,12 +5548,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "113-MC-21",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "2",
+    "noteId": "2-06",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "113年",
@@ -5498,11 +5573,11 @@
     "theme": "行為學習與班級經營",
     "concepts": "增強與制約",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "113-MC-22",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5523,7 +5598,7 @@
     "theme": "行為學習與班級經營",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "113-MC-23",
@@ -5552,7 +5627,7 @@
   },
   {
     "id": "113-MC-24",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5573,11 +5648,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "後設認知、認知負荷",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "113-MC-25",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5598,7 +5673,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-01",
@@ -5627,8 +5702,8 @@
   },
   {
     "id": "114-MC-02",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s6.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -5648,7 +5723,7 @@
     "theme": "學習動機與自我調整",
     "concepts": "溫納",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "114-MC-03",
@@ -5677,8 +5752,8 @@
   },
   {
     "id": "114-MC-04",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s3.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -5698,12 +5773,18 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "11-s4.2"
+    ],
+    "relatedChapters": [
+      "11"
+    ]
   },
   {
     "id": "114-MC-05",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "10",
+    "noteId": "10-s5.6",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -5723,11 +5804,11 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "114-MC-06",
-    "chapter": "",
+    "chapter": "9",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5748,11 +5829,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念"
   },
   {
     "id": "114-MC-07",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5773,11 +5854,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-08",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5798,11 +5879,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "自我效能",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-09",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5823,12 +5904,15 @@
     "theme": "行為學習與班級經營",
     "concepts": "阿德勒/德萊克斯",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-12"
+    ]
   },
   {
     "id": "114-MC-10",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -5848,11 +5932,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "後設認知",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "114-MC-11",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5873,11 +5957,11 @@
     "theme": "行為學習與班級經營",
     "concepts": "阿德勒/德萊克斯",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-12",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5898,7 +5982,10 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "10-s5.6"
+    ]
   },
   {
     "id": "114-MC-13",
@@ -5933,8 +6020,8 @@
   },
   {
     "id": "114-MC-14",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "12",
+    "noteId": "12-s2.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -5954,11 +6041,14 @@
     "theme": "情緒、人格與自我發展",
     "concepts": "馬西亞",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "12-s2.5"
+    ]
   },
   {
     "id": "114-MC-15",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -5979,11 +6069,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-16",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6004,7 +6094,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "個別化教育計畫",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-17",
@@ -6033,7 +6123,7 @@
   },
   {
     "id": "114-MC-18",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6054,7 +6144,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-19",
@@ -6087,7 +6177,7 @@
   },
   {
     "id": "114-MC-20",
-    "chapter": "",
+    "chapter": "T3",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6108,7 +6198,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "ADHD",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-21",
@@ -6137,7 +6227,7 @@
   },
   {
     "id": "114-MC-22",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6158,11 +6248,14 @@
     "theme": "行為學習與班級經營",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-06"
+    ]
   },
   {
     "id": "114-MC-23",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6183,12 +6276,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "114-MC-24",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -6208,11 +6301,11 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "114-MC-25",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6233,7 +6326,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "增強與制約",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-01",
@@ -6262,7 +6355,7 @@
   },
   {
     "id": "115-MC-02",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6283,12 +6376,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "同理/我訊息",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-03",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s4.3",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -6308,7 +6401,10 @@
     "theme": "記憶與訊息處理",
     "concepts": "認知負荷",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s4.1"
+    ]
   },
   {
     "id": "115-MC-04",
@@ -6337,8 +6433,8 @@
   },
   {
     "id": "115-MC-05",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -6358,7 +6454,7 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "115-MC-06",
@@ -6387,7 +6483,7 @@
   },
   {
     "id": "115-MC-07",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6408,12 +6504,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "同理/我訊息",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-08",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s6.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -6433,7 +6529,10 @@
     "theme": "學習動機與自我調整",
     "concepts": "後設認知",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s4.4"
+    ]
   },
   {
     "id": "115-MC-09",
@@ -6462,7 +6561,7 @@
   },
   {
     "id": "115-MC-10",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6483,12 +6582,15 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "relatedNotes": [
+      "2-12"
+    ]
   },
   {
     "id": "115-MC-11",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s5.1",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -6508,12 +6610,12 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "史坦伯格",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "115-MC-12",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s4.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -6533,12 +6635,18 @@
     "theme": "道德、家庭與同儕關係",
     "concepts": "柯柏格",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "9-s3.3"
+    ],
+    "relatedChapters": [
+      "9"
+    ]
   },
   {
     "id": "115-MC-13",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "9",
+    "noteId": "9-s6.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -6558,11 +6666,17 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "近側發展區與鷹架",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）",
+    "relatedNotes": [
+      "2-10"
+    ],
+    "relatedChapters": [
+      "2"
+    ]
   },
   {
     "id": "115-MC-14",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6583,7 +6697,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-15",
@@ -6612,7 +6726,7 @@
   },
   {
     "id": "115-MC-16",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6633,11 +6747,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-17",
-    "chapter": "",
+    "chapter": "T2",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6658,11 +6772,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-18",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6683,11 +6797,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "增強與制約",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-19",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6708,11 +6822,11 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-20",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6733,7 +6847,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-21",
@@ -6795,7 +6909,7 @@
   },
   {
     "id": "115-MC-23",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6816,12 +6930,12 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "115-MC-24",
-    "chapter": "",
-    "noteId": "",
+    "chapter": "11",
+    "noteId": "11-s3.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -6841,11 +6955,11 @@
     "theme": "學習動機與自我調整",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "已依文字筆記考點對照（未完成逐選項辨析）"
   },
   {
     "id": "115-MC-25",
-    "chapter": "",
+    "chapter": "T1",
     "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
@@ -6866,7 +6980,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "尚待對照教師後續章節"
+    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍"
   },
   {
     "id": "C-001",
