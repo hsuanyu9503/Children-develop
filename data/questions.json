@@ -218,7 +218,7 @@
   {
     "id": "106-MC-07",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.8",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -238,7 +238,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "兒童團體輔導的實施",
@@ -803,7 +803,7 @@
   {
     "id": "106-MC-23",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.8",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -823,7 +823,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "團體療效因子：利他性",
@@ -1220,7 +1220,8 @@
       }
     },
     "relatedNotes": [
-      "9-s4.5"
+      "9-s4.5",
+      "T-s3.7"
     ]
   },
   {
@@ -2460,7 +2461,7 @@
   {
     "id": "1082-MC-09",
     "chapter": "T3",
-    "noteId": "",
+    "noteId": "T-s3.4",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -2480,7 +2481,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「特殊需求與適應困難」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "自閉症的特徵",
@@ -2746,7 +2747,7 @@
   {
     "id": "1082-MC-17",
     "chapter": "T3",
-    "noteId": "",
+    "noteId": "T-s3.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -2766,7 +2767,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「特殊需求與適應困難」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "創傷後壓力疾患",
@@ -2811,7 +2812,10 @@
         "C": "實作評量看學生實際操作或完成作品的表現。",
         "D": "評量中加入引導，比較協助後的進步，屬動態評量。"
       }
-    }
+    },
+    "relatedNotes": [
+      "T-s2.8"
+    ]
   },
   {
     "id": "1082-MC-19",
@@ -3286,7 +3290,7 @@
   {
     "id": "109-MC-02",
     "chapter": "T3",
-    "noteId": "",
+    "noteId": "T-s3.7",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -3306,7 +3310,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「特殊需求與適應困難」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "學業低落個案的輔導步驟",
@@ -3531,7 +3535,7 @@
   {
     "id": "109-MC-09",
     "chapter": "T2",
-    "noteId": "",
+    "noteId": "T-s2.8",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -3551,7 +3555,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「學習動機與班級經營」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「學習動機與班級經營」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "多元教學與評量",
@@ -3859,7 +3863,7 @@
   {
     "id": "109-MC-18",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.9",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -3879,7 +3883,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "諮詢服務與系統合作",
@@ -3926,7 +3930,8 @@
       }
     },
     "relatedNotes": [
-      "9-s4.5"
+      "9-s4.5",
+      "T-s3.7"
     ]
   },
   {
@@ -4151,7 +4156,7 @@
   {
     "id": "109-MC-26",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.10",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -4171,7 +4176,7 @@
     "theme": "情緒、人格與自我發展",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "五大人格特質：神經質",
@@ -5327,7 +5332,7 @@
   {
     "id": "111-MC-04",
     "chapter": "T3",
-    "noteId": "",
+    "noteId": "T-s3.6",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -5347,7 +5352,7 @@
     "theme": "特殊需求與學生適應",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「特殊需求與適應困難」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "網路成癮的核心徵兆",
@@ -5397,7 +5402,7 @@
   {
     "id": "111-MC-06",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.9",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -5417,7 +5422,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "親師溝通",
@@ -6322,7 +6327,7 @@
   {
     "id": "112-MC-07",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.8",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -6342,7 +6347,7 @@
     "theme": "諮商學派與輔導技巧",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "小團體的初期目標",
