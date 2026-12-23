@@ -324,6 +324,11 @@ body{font-size:15px;line-height:1.75}
 .rich-note-bottom {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:18px;padding-top:10px;border-top:1px solid var(--line);}
 .rich-search-result {color:var(--muted);margin:16px 0 20px;}
 @media(max-width:600px){.rich-toc>div{grid-template-columns:1fr}.rich-note-top{padding-right:9px}.rich-body,.rich-intro.rich-body,.rich-source.rich-body{padding:14px;font-size:14px}.rich-note-title{gap:8px;font-size:14px}.rich-unit-head h2{font-size:16px}.rich-fold-body{padding:12px}.rich-num{min-width:40px}.rich-body table{font-size:13px}}
+/* 手機表格：三欄以內自動換行；四欄以上可滑動，並固定第一欄。 */
+@media(max-width:600px){.rich-body table:not(:has(tr>:nth-child(4))){min-width:0}.rich-body table:not(:has(tr>:nth-child(4))) :is(th,td){min-width:62px;padding:8px 7px;overflow-wrap:break-word}
+@media(max-width:380px){.rich-body table:not(:has(tr>:nth-child(4))){font-size:12px}.rich-body table:not(:has(tr>:nth-child(4))) :is(th,td){padding:8px 5px}}
+.rich-table-scroll:has(tr>:nth-child(4))::before,.ans-table:has(tr>:nth-child(4))::before{content:"左右滑動看完整表格 →";display:block;position:sticky;left:0;width:max-content;padding:6px 10px;font-size:11px;color:var(--muted)}
+.rich-body tr:has(>:nth-child(4))>:first-child:not([rowspan]){position:sticky;left:0;z-index:1;max-width:140px;background:var(--surface2);box-shadow:1px 0 0 var(--line)}}
 
 </style>
 </head><body>
@@ -352,7 +357,7 @@ body{font-size:15px;line-height:1.75}
   <div class="top-actions"><span class="top-pill">11 CHAPTER GROUPS</span><button id="themeToggle" class="icon-btn" aria-label="切換深淺色">◐</button></div>
 </header>
 <main id="page" tabindex="-1" aria-live="polite"></main>
-<footer class="foot"><span>兒童發展 · 全範圍複習版 v2.29.0</span><span>依課堂教材與歷屆試題整理</span></footer>
+<footer class="foot"><span>兒童發展 · 全範圍複習版 v2.30.0</span><span>依課堂教材與歷屆試題整理</span></footer>
 </div></div>
 <div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
 <script>
