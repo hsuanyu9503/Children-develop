@@ -548,7 +548,7 @@
   {
     "id": "106-MC-16",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s5.6",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -568,7 +568,7 @@
     "theme": "認知發展、智力與創造力",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "情緒智力",
@@ -2893,7 +2893,7 @@
   {
     "id": "1082-MC-21",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s4.6",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第2次",
@@ -2913,7 +2913,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "108-2國民小學-兒童發展與輔導.pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "內隱學習與內隱記憶",
@@ -3360,7 +3360,7 @@
   {
     "id": "109-MC-04",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s4.9",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -3380,7 +3380,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "訊息處理的改變機制：類化",
@@ -5618,7 +5618,7 @@
   {
     "id": "111-MC-12",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s4.7",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -5638,7 +5638,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "關鍵字法",
@@ -5939,7 +5939,7 @@
   {
     "id": "111-MC-21",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s6.6",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "111年",
@@ -5959,7 +5959,7 @@
     "theme": "語言與讀寫發展",
     "concepts": "",
     "filename": "2_111國民小學_學習者發展與適性輔導(試題本)(1).pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "雙語經驗與執行功能",
@@ -6619,7 +6619,7 @@
   {
     "id": "112-MC-15",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s4.8",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -6639,7 +6639,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "倒攝抑制",
@@ -6654,7 +6654,7 @@
   {
     "id": "112-MC-16",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s4.7",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "112年",
@@ -6674,7 +6674,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "9-1_112國民小學_學習者發展與適性輔導(試題本)_正卷.pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "外在記憶輔助",
@@ -7564,7 +7564,10 @@
         "C": "程序記憶是技能與步驟，例如騎腳踏車。",
         "D": "個人親身經歷的事件，屬情節記憶。"
       }
-    }
+    },
+    "relatedNotes": [
+      "9-s4.6"
+    ]
   },
   {
     "id": "113-MC-16",
@@ -7872,7 +7875,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "後設認知、認知負荷",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照延伸考點的站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "外在認知負荷",
@@ -8112,7 +8115,7 @@
   {
     "id": "114-MC-06",
     "chapter": "9",
-    "noteId": "",
+    "noteId": "9-s4.10",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -8132,7 +8135,7 @@
     "theme": "記憶與訊息處理",
     "concepts": "",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "依考點歸入本章；現有筆記尚未涵蓋此概念",
+    "assignment": "依考點歸入本章；已對照站內補充筆記（自編，待複核）",
     "explanationLevel": "full",
     "analysis": {
       "concept": "前導組織",
