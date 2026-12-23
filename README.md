@@ -1,4 +1,12 @@
-# 兒童發展複習網站 v2.31.2｜CH09～CH12 完整文字筆記
+# 兒童發展複習網站 v2.32.0｜CH09～CH12 完整文字筆記
+
+## v2.32.0 圖卡載入與離線閱讀
+
+- 新增 `assets/full/`：113 張圖卡的 WebP 閱讀版，尺寸不變，總量由 89 MB 降為 33 MB；原始 JPG 保留在 `assets/`。
+- 點開圖卡時先顯示縮圖，清晰版載入後自動換上；失敗時可重試。
+- 新增 `sw.js`：看過的圖卡存在裝置上，沒有網路時仍可開啟網站與已儲存的圖卡。
+- 圖片筆記庫可下載整章圖片；「資料與設定」可查看用量與清除。
+- 替換同檔名圖片時，須同時更新 `sw.js` 的 `IMG` 與 `index.html` 的 `IMG_CACHE` 版本號。
 
 ## v2.31.2 各頁版面細節
 
@@ -156,7 +164,7 @@
 
 ## 部署 GitHub Pages
 
-上傳 ZIP 解壓後內容（`index.html`、`data/`、`assets/`、`README.md`）到儲存庫**根目錄**。在 Settings → Pages → Deploy from a branch 中選 `main`/`root`。
+上傳 ZIP 解壓後內容（`index.html`、`sw.js`、`data/`、`assets/`、`README.md`）到儲存庫**根目錄**。在 Settings → Pages → Deploy from a branch 中選 `main`/`root`。
 
 若在 iPad GitHub 網頁無法上傳資料夾，可依序進入 `assets` 及 `assets/thumbs` 資料夾，使用 Upload files 逐批上傳所含檔案；或在電腦上解壓並整個資料夾上傳。只上傳 ZIP 本身不能部署成網站。
 
