@@ -337,6 +337,18 @@ body{font-size:15px;line-height:1.75}
 .rich-body tr:has(>:nth-child(4))>*{min-width:112px}
 .rich-body tr:has(>:nth-child(4))>:first-child:not([rowspan]){position:sticky;left:0;z-index:1;max-width:140px;background:var(--surface2);box-shadow:1px 0 0 var(--line)}}
 
+/* 版面細節：按鈕與短數字不斷行，標題避免末行孤字。 */
+.nw,.stat strong,.setting-item .btn,[data-act=finishQuiz]{white-space:nowrap}
+.setting-item>:last-child,[data-act=finishQuiz]{flex-shrink:0}
+h1,h2,h3,h4,.btn,.sidebar small,.stat span{text-wrap:balance}
+p,li,.option,.note-bullet{text-wrap:pretty}
+.stat{align-content:space-between}.stats:has(.line) .stat{align-content:start}
+.modal-back{grid-template-columns:minmax(0,1fr)}.modal-card{max-width:100%;justify-self:center}
+.review-row :is(h3,h4,strong){text-wrap:pretty}
+[data-theme="dark"] .chapter-card{border-color:var(--line)}[data-theme="dark"] .chapter-card .chap-num{box-shadow:none}
+@media(min-width:801px) and (max-width:1250px){.toolbar .searchbar{width:100%;margin-left:0}.toolbar .search-input{width:100%}}
+@media(min-width:801px) and (max-width:960px){.review-row{flex-direction:column;align-items:stretch}.review-row>.btn{align-self:flex-start}.stat{padding:18px 16px}.stat strong{font-size:24px}}
+@media(max-width:510px){.section-head{flex-wrap:wrap;gap:4px 18px}}
 </style>
 </head><body>
 <div class="shell">
@@ -364,7 +376,7 @@ body{font-size:15px;line-height:1.75}
   <div class="top-actions"><span class="top-pill">11 CHAPTER GROUPS</span><button id="themeToggle" class="icon-btn" aria-label="切換深淺色">◐</button></div>
 </header>
 <main id="page" tabindex="-1" aria-live="polite"></main>
-<footer class="foot"><span>兒童發展 · 全範圍複習版 v2.31.1</span><span>依課堂教材與歷屆試題整理</span></footer>
+<footer class="foot"><span>兒童發展 · 全範圍複習版 v2.31.2</span><span>依課堂教材與歷屆試題整理</span></footer>
 </div></div>
 <div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
 <script>
@@ -441,7 +453,7 @@ function dashboard(){const d=saved.completed.length,attempts=Object.values(saved
 <section class="hero"><div class="hero-content"><span class="hero-kicker">CHILD DEVELOPMENT · STUDY SPACE</span><h1>把理解，變成你的底氣。</h1><p>第一至十二章文字筆記已收錄，並提供歷屆題庫與自選章節練習。前八章共 ${G.length} 張圖卡；第九至十二章圖片將分階段補齊。</p><div class="btn-row"><button class="btn" data-act="goto" data-v="notes">閱讀章節重點 ↗</button><button class="btn alt" data-act="goto" data-v="quiz">自選章節練習 →</button></div></div></section>
 <div class="stats"><div class="card stat"><span>章節群組</span><strong>${C.length} <small class="tiny muted">組</small></strong></div><div class="card stat"><span>已讀重點</span><strong>${d} <small class="tiny muted">/ ${N.length}</small></strong></div><div class="card stat"><span>歷屆考題</span><strong>332 <small class="tiny muted">題</small></strong></div><div class="card stat"><span>累積作答</span><strong>${attempts.length} <small class="tiny muted">次</small></strong><div class="line"><i style="width:${attempts.length?right/attempts.length*100:0}%"></i></div></div></div>
 <div class="section-head"><h2>學習範圍 · 十一組章節</h2><span class="tiny">第三、四章合併；第十一、十二章獨立閱讀</span></div>
-<div class="chap-grid">${C.map(c=>{const ns=N.filter(x=>x.chapter===c.id),done=doneCount(c.id),count=allByChapter(c.id).length,images=G.filter(x=>x.chapter===c.id&&x.src).length;return `<div class="card chapter-card"><div class="chap-head"><div class="chap-num">${e(c.id)}</div><div><div class="chapter-label">${e(c.label)}</div><h3>${e(c.title)}</h3></div></div><p class="desc">${e(c.desc)}</p><div class="progress-track"><b style="width:${ns.length?done/ns.length*100:0}%"></b></div><div class="tiny muted">${ns.length?done+' / '+ns.length+' 個筆記已閱讀':images?images+' 張圖片已收錄 · 文字筆記待補':'教材待補'} · ${count} 題可練習</div><button class="btn small" data-act="${ns.length?'openChapter':images?'openGalleryChapter':'openChapter'}" data-v="${e(c.id)}">${ns.length?'前往本章':images?'閱讀圖片筆記':'查看章節狀態'} →</button></div>`}).join('')}</div>
+<div class="chap-grid">${C.map(c=>{const ns=N.filter(x=>x.chapter===c.id),done=doneCount(c.id),count=allByChapter(c.id).length,images=G.filter(x=>x.chapter===c.id&&x.src).length;return `<div class="card chapter-card"><div class="chap-head"><div class="chap-num">${e(c.id)}</div><div><div class="chapter-label">${e(c.label)}</div><h3>${e(c.title)}</h3></div></div><p class="desc">${e(c.desc)}</p><div class="progress-track"><b style="width:${ns.length?done/ns.length*100:0}%"></b></div><div class="tiny muted">${ns.length?done+' / '+ns.length+' 個筆記已閱讀':images?images+' 張圖片已收錄 · 文字筆記待補':'教材待補'} · <span class="nw">${count} 題可練習</span></div><button class="btn small" data-act="${ns.length?'openChapter':images?'openGalleryChapter':'openChapter'}" data-v="${e(c.id)}">${ns.length?'前往本章':images?'閱讀圖片筆記':'查看章節狀態'} →</button></div>`}).join('')}</div>
 <div class="card" style="margin-top:16px"><div class="chapter-label">延伸考點</div><h3 style="margin:4px 0 8px">輔導諮商、學習動機、班級經營與特殊需求</h3><div class="tiny muted" style="margin-bottom:12px">${doneCount(EXT.id)} / ${N.filter(n=>n.chapter===EXT.id).length} 個筆記已閱讀 · 站內自編，待複核</div><button class="btn small" data-act="openChapter" data-v="T">閱讀延伸考點筆記 →</button></div>
 <div class="section-head"><h2>題庫說明</h2></div><div class="infostrip">目前收錄歷屆 ${Q.filter(q=>q.type==='past').length} 題選擇題、${E.length} 題非選擇／綜合題，以及獨立標示的 ${Q.filter(q=>q.type==='course').length} 題自編練習。歷屆選擇題已全部分類：可對應筆記的歸入各章，其餘歸入「輔導、諮商與評估」等延伸考點。第九至十二章的全章自測可在各章筆記內閱讀；歷屆選擇題均已附自編逐選項解析；申論題已分章，並全部附思考方向與自編參考答案。</div>`}
 
@@ -535,7 +547,7 @@ function gallery(){
 }
 function captureQuizFilters(){if($('qType'))state.quizType=$('qType').value;if($('qMode'))state.quizMode=$('qMode').value;if($('qCount'))state.quizCount=Number($('qCount').value);if($('qTheme'))state.quizTheme=$('qTheme').value;}
 function selectionCards(){return `<div class="selection-tools"><button class="btn small" data-act="allChapters">全部章節</button><button class="btn small" data-act="earlyChapters">第一至第五章</button><button class="btn small" data-act="clearChapters">清除選取</button></div>
-${[[C,''],[TOPICS,'延伸考點（筆記見「章節重點筆記」的延伸考點分頁）']].map(([groups,title])=>`${title?`<p class="quiz-selection-note">${title}</p>`:''}<div class="choice-grid">${groups.map(c=>{const count=allByChapter(c.id).filter(q=>q.type==='past').length,extra=allByChapter(c.id).filter(q=>q.type==='course').length;return `<label class="chapter-choice ${state.quizChapters.includes(c.id)?'checked':''}"><input type="checkbox" data-chapter-choice="${e(c.id)}" ${state.quizChapters.includes(c.id)?'checked':''}><span><strong>${e(c.label)}</strong><small>${count} 題歷屆${extra?' · '+extra+' 題自編':''}${c.status==='待補教材'?' · 待補教材':''}</small></span></label>`}).join('')}</div>`).join('')}
+${[[C,''],[TOPICS,'延伸考點（筆記見「章節重點筆記」的延伸考點分頁）']].map(([groups,title])=>`${title?`<p class="quiz-selection-note">${title}</p>`:''}<div class="choice-grid">${groups.map(c=>{const count=allByChapter(c.id).filter(q=>q.type==='past').length,extra=allByChapter(c.id).filter(q=>q.type==='course').length;return `<label class="chapter-choice ${state.quizChapters.includes(c.id)?'checked':''}"><input type="checkbox" data-chapter-choice="${e(c.id)}" ${state.quizChapters.includes(c.id)?'checked':''}><span><strong>${e(c.label)}</strong><small><span class="nw">${count} 題歷屆</span>${extra?' · <span class="nw">'+extra+' 題自編</span>':''}${c.status==='待補教材'?' · 待補教材':''}</small></span></label>`}).join('')}</div>`).join('')}
 ${E.some(q=>!q.chapter)?`<div class="choice-filter"><input type="checkbox" id="includePending" ${state.includePending?'checked':''}><label for="includePending"><strong>申論練習包含尚待分章的題目</strong></label><small>選擇題已全部分類；另有 ${E.filter(q=>!q.chapter).length} 題申論與綜合題尚未分章，選取自訂章節時預設不加入。</small></div>`:''}`}
 function statsQuiz(){const official=Q.filter(x=>x.type==='past').length,course=Q.length-official,available=eligibleQuiz().length;return `${pageHead('QUESTION PRACTICE','題庫練習 · 自選章節','可自由勾選多個章節群組、篩選考點主題，並選擇練習或模擬測驗。')}
 <div class="stats" style="margin:0 0 22px"><div class="card stat"><span>歷屆選擇題</span><strong>${official}</strong></div><div class="card stat"><span>歷屆申論與綜合題</span><strong>${E.length}</strong></div><div class="card stat"><span>獨立自編練習</span><strong>${course}</strong></div><div class="card stat"><span>目前可選取</span><strong>${available}</strong></div></div>
