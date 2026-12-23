@@ -768,7 +768,7 @@
   {
     "id": "106-MC-22",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "106年",
@@ -788,7 +788,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "106國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "人格測驗的效度量尺",
@@ -1083,7 +1083,7 @@
   {
     "id": "1081-MC-01",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -1103,7 +1103,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "測驗工具的選擇",
@@ -1853,7 +1853,7 @@
   {
     "id": "1081-MC-22",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "108年第1次",
@@ -1873,7 +1873,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "108-1國民小學-兒童發展與輔導(1).pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "評定量表",
@@ -3713,7 +3713,7 @@
   {
     "id": "109-MC-14",
     "chapter": "T1",
-    "noteId": "",
+    "noteId": "T-s1.5",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "109年",
@@ -3733,7 +3733,7 @@
     "theme": "發展研究與心理測量",
     "concepts": "",
     "filename": "109國民小學-兒童發展與輔導.pdf",
-    "assignment": "延伸考點「輔導、諮商與評估」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「輔導、諮商與評估」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "投射測驗",
@@ -7672,7 +7672,7 @@
   {
     "id": "113-MC-19",
     "chapter": "T3",
-    "noteId": "",
+    "noteId": "T-s3.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "113年",
@@ -7692,7 +7692,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "個別化教育計畫",
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
-    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「特殊需求與適應困難」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "個別化教育計畫的規定",
@@ -7877,7 +7877,10 @@
         "C": "改善組織與呈現方式，可降低外在認知負荷。",
         "D": "增生認知負荷有助於建立基模，不是教學上要降低的對象。"
       }
-    }
+    },
+    "relatedNotes": [
+      "T-s2.6"
+    ]
   },
   {
     "id": "113-MC-25",
@@ -8472,7 +8475,7 @@
   {
     "id": "114-MC-16",
     "chapter": "T3",
-    "noteId": "",
+    "noteId": "T-s3.2",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "114年",
@@ -8492,7 +8495,7 @@
     "theme": "輔導制度、倫理與兒少保護",
     "concepts": "個別化教育計畫",
     "filename": "114國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
-    "assignment": "延伸考點「特殊需求與適應困難」：不屬於十二章筆記範圍",
+    "assignment": "延伸考點「特殊需求與適應困難」：已對照站內補充筆記；逐選項解析為自編，待複核",
     "explanationLevel": "full",
     "analysis": {
       "concept": "個別化教育計畫的擬定",
@@ -8921,6 +8924,7 @@
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
     "assignment": "已依文字筆記考點對照；逐選項解析為自編，待複核",
     "relatedNotes": [
+      "T-s2.6",
       "9-s4.1"
     ],
     "explanationLevel": "full",
