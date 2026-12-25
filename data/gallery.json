@@ -2610,7 +2610,7 @@
       "自我認識"
     ],
     "summary": "自我概念是對自身特質、能力、身分的整體認識；自我界定是表達自己是誰的具體描述。",
-    "relatedNote": "8-01",
+    "relatedNote": "8-s1.2",
     "relatedChapters": [],
     "src": "assets/ch08_01.jpg",
     "status": "built-in",
@@ -2634,7 +2634,7 @@
       "理想自我"
     ],
     "summary": "幼兒的自我描述可由片段走向連結，再逐步形成較平衡的自我表徵。",
-    "relatedNote": "8-02",
+    "relatedNote": "8-s1.3",
     "relatedChapters": [],
     "src": "assets/ch08_02.jpg",
     "status": "built-in",
@@ -2657,7 +2657,7 @@
       "目的感"
     ],
     "summary": "艾瑞克森第三階段著重3～6歲幼兒發展主動性與目的感。",
-    "relatedNote": "8-03",
+    "relatedNote": "8-s1.4",
     "relatedChapters": [],
     "src": "assets/ch08_03.jpg",
     "status": "built-in",
@@ -2680,7 +2680,7 @@
       "性別刻板印象"
     ],
     "summary": "性別發展須區分群體差異、角色期待、刻板印象、認同與表現等不同概念。",
-    "relatedNote": "8-04",
+    "relatedNote": "8-s2.1",
     "relatedChapters": [],
     "src": "assets/ch08_04.jpg",
     "status": "built-in",
@@ -2704,7 +2704,7 @@
       "社會學習"
     ],
     "summary": "生物、演化、心理、認知與社會學習取向從不同角度解釋性別發展。",
-    "relatedNote": "8-05",
+    "relatedNote": "8-s2.2",
     "relatedChapters": [],
     "src": "assets/ch08_05.jpg",
     "status": "built-in",
@@ -2727,14 +2727,17 @@
       "性別一致"
     ],
     "summary": "柯爾柏格提出兒童對性別類別穩定性的理解具有典型發展歷程。",
-    "relatedNote": "8-06",
+    "relatedNote": "8-s2.4",
     "relatedChapters": [],
     "src": "assets/ch08_06.jpg",
     "status": "built-in",
     "mime": "image/jpeg",
     "thumb": "assets/thumbs/ch08_06.webp",
     "full": "assets/full/ch08_06.webp",
-    "bytes": 374762
+    "bytes": 374762,
+    "relatedNotes": [
+      "8-s2.3"
+    ]
   },
   {
     "id": "img-8-07",
@@ -2749,7 +2752,7 @@
       "個別差異"
     ],
     "summary": "性別刻板印象是對性別所作的概括推論，會經家庭、學校、同儕與媒體擴散。",
-    "relatedNote": "8-07",
+    "relatedNote": "8-s2.5",
     "relatedChapters": [],
     "src": "assets/ch08_07.jpg",
     "status": "built-in",
@@ -2773,7 +2776,7 @@
       "性別不一致"
     ],
     "summary": "性別認同、性別表現與性傾向是彼此不同的概念，教育應尊重差異並維護安全。",
-    "relatedNote": "8-08",
+    "relatedNote": "8-s2.6",
     "relatedChapters": [],
     "src": "assets/ch08_08.jpg",
     "status": "built-in",
@@ -2796,7 +2799,7 @@
       "規則性遊戲"
     ],
     "summary": "從活動形式而非玩具名稱，辨識四種常見的遊戲型態。",
-    "relatedNote": "8-09",
+    "relatedNote": "8-s3.2",
     "relatedChapters": [],
     "src": "assets/ch08_09.jpg",
     "status": "built-in",
@@ -2819,7 +2822,7 @@
       "合作遊戲"
     ],
     "summary": "帕頓依社會參與方式整理六種遊戲類型，呈現互動特徵。",
-    "relatedNote": "8-10",
+    "relatedNote": "8-s3.3",
     "relatedChapters": [],
     "src": "assets/ch08_10.jpg",
     "status": "built-in",
@@ -2842,7 +2845,7 @@
       "遊戲理論"
     ],
     "summary": "皮亞傑、史密蘭斯基與帕頓分別從認知發展、活動形式及社會參與角度分類遊戲。",
-    "relatedNote": "8-11",
+    "relatedNote": "8-s3.4",
     "relatedChapters": [],
     "src": "assets/ch08_11.jpg",
     "status": "built-in",
@@ -2865,7 +2868,7 @@
       "刻板印象"
     ],
     "summary": "遊戲偏好受到個人、文化、家庭、同儕與媒體多重因素影響。",
-    "relatedNote": "8-12",
+    "relatedNote": "8-s3.5",
     "relatedChapters": [],
     "src": "assets/ch08_12.jpg",
     "status": "built-in",
@@ -2889,14 +2892,17 @@
       "利社會行為"
     ],
     "summary": "同儕關係提供友誼、合作與社會學習的機會；利社會行為是促進他人福祉的自發行動。",
-    "relatedNote": "8-13",
+    "relatedNote": "8-s3.6",
     "relatedChapters": [],
     "src": "assets/ch08_13.jpg",
     "status": "built-in",
     "mime": "image/jpeg",
     "thumb": "assets/thumbs/ch08_13.webp",
     "full": "assets/full/ch08_13.webp",
-    "bytes": 399382
+    "bytes": 399382,
+    "relatedNotes": [
+      "8-s3.7"
+    ]
   },
   {
     "id": "img-8-14",
@@ -2913,14 +2919,17 @@
       "回應程度"
     ],
     "summary": "父母教養風格可以透過要求／控制程度與回應／涉入程度的組合來辨識。",
-    "relatedNote": "8-14",
+    "relatedNote": "8-s4.2",
     "relatedChapters": [],
     "src": "assets/ch08_14.jpg",
     "status": "built-in",
     "mime": "image/jpeg",
     "thumb": "assets/thumbs/ch08_14.webp",
     "full": "assets/full/ch08_14.webp",
-    "bytes": 365012
+    "bytes": 365012,
+    "relatedNotes": [
+      "8-s4.1"
+    ]
   },
   {
     "id": "img-8-15",
@@ -2936,7 +2945,7 @@
       "正向管教"
     ],
     "summary": "管教、懲罰與體罰在目的及方式上不同；有效管教重視引導與自我管理。",
-    "relatedNote": "8-15",
+    "relatedNote": "8-s4.3",
     "relatedChapters": [],
     "src": "assets/ch08_15.jpg",
     "status": "built-in",
@@ -2959,7 +2968,7 @@
       "責任能力"
     ],
     "summary": "過度保護、介入與控制可能減少孩子練習自主及負責的機會。",
-    "relatedNote": "8-16",
+    "relatedNote": "8-s4.4",
     "relatedChapters": [],
     "src": "assets/ch08_16.jpg",
     "status": "built-in",
@@ -2983,7 +2992,7 @@
       "親職化"
     ],
     "summary": "Bowen 家庭系統理論強調家庭成員之間的情緒互動與角色關係。",
-    "relatedNote": "8-17",
+    "relatedNote": "8-s4.5",
     "relatedChapters": [],
     "src": "assets/ch08_17.jpg",
     "status": "built-in",
@@ -3006,7 +3015,7 @@
       "教育公平"
     ],
     "summary": "親職焦慮、家庭社經地位與文化條件共同形塑教育機會和教養壓力。",
-    "relatedNote": "8-18",
+    "relatedNote": "8-s4.6",
     "relatedChapters": [],
     "src": "assets/ch08_18.jpg",
     "status": "built-in",
@@ -3028,7 +3037,7 @@
       "關係性攻擊"
     ],
     "summary": "兒童攻擊行為可依意圖與功能辨識工具性、敵意性及關係性攻擊。",
-    "relatedNote": "8-19",
+    "relatedNote": "8-s5.2",
     "relatedChapters": [],
     "src": "assets/ch08_19.jpg",
     "status": "built-in",
@@ -3051,7 +3060,7 @@
       "主動性攻擊"
     ],
     "summary": "攻擊行為可從「如何造成傷害」與「為何發生」兩個不同向度比較。",
-    "relatedNote": "8-20",
+    "relatedNote": "8-s5.2",
     "relatedChapters": [],
     "src": "assets/ch08_20.jpg",
     "status": "built-in",
@@ -3074,14 +3083,17 @@
       "媒體影響"
     ],
     "summary": "攻擊行為形成可能受個人特質、認知、家庭、同儕與媒體環境共同影響。",
-    "relatedNote": "8-21",
+    "relatedNote": "8-s6.1",
     "relatedChapters": [],
     "src": "assets/ch08_21.jpg",
     "status": "built-in",
     "mime": "image/jpeg",
     "thumb": "assets/thumbs/ch08_21.webp",
     "full": "assets/full/ch08_21.webp",
-    "bytes": 398648
+    "bytes": 398648,
+    "relatedNotes": [
+      "8-s5.1"
+    ]
   },
   {
     "id": "img-8-22",
@@ -3097,14 +3109,17 @@
       "數位素養"
     ],
     "summary": "社群媒體可能提供支持、學習和創造機會，也可能伴隨比較、衝突與壓力。",
-    "relatedNote": "8-22",
+    "relatedNote": "8-s6.2",
     "relatedChapters": [],
     "src": "assets/ch08_22.jpg",
     "status": "built-in",
     "mime": "image/jpeg",
     "thumb": "assets/thumbs/ch08_22.webp",
     "full": "assets/full/ch08_22.webp",
-    "bytes": 421824
+    "bytes": 421824,
+    "relatedNotes": [
+      "8-s6.3"
+    ]
   },
   {
     "id": "img-8-23",
@@ -3120,7 +3135,7 @@
       "安全支持"
     ],
     "summary": "嚴重攻擊或校園暴力涉及多個風險因素的長期交互作用。",
-    "relatedNote": "8-23",
+    "relatedNote": "8-s5.4",
     "relatedChapters": [],
     "src": "assets/ch08_23.jpg",
     "status": "built-in",
@@ -3143,7 +3158,7 @@
       "情緒調節"
     ],
     "summary": "前額葉、杏仁核及相關神經網路共同參與情緒與衝動調節。",
-    "relatedNote": "8-24",
+    "relatedNote": "8-s5.5",
     "relatedChapters": [],
     "src": "assets/ch08_24.jpg",
     "status": "built-in",
@@ -3166,14 +3181,17 @@
       "偏差行為"
     ],
     "summary": "社會鍵理論與破窗理論從社會連結與環境秩序理解偏差行為。",
-    "relatedNote": "8-25",
+    "relatedNote": "8-s5.6",
     "relatedChapters": [],
     "src": "assets/ch08_25.jpg",
     "status": "built-in",
     "mime": "image/jpeg",
     "thumb": "assets/thumbs/ch08_25.webp",
     "full": "assets/full/ch08_25.webp",
-    "bytes": 407352
+    "bytes": 407352,
+    "relatedNotes": [
+      "8-s5.7"
+    ]
   },
   {
     "id": "img-8-26",
@@ -3190,7 +3208,7 @@
       "網路霸凌"
     ],
     "summary": "校園霸凌需辨識故意性、持續性、行為方式與造成的損害，並依法通報處理。",
-    "relatedNote": "8-26",
+    "relatedNote": "8-s7.1",
     "relatedChapters": [],
     "src": "assets/ch08_26.jpg",
     "status": "built-in",
@@ -3213,7 +3231,7 @@
       "調查"
     ],
     "summary": "校園霸凌事件應先保護與通報，再由學校依法受理、處理與持續輔導。",
-    "relatedNote": "8-27",
+    "relatedNote": "8-s7.2",
     "relatedChapters": [],
     "src": "assets/ch08_27.jpg",
     "status": "built-in",
@@ -3236,7 +3254,7 @@
       "性平三法"
     ],
     "summary": "性平三法分別規範校園、職場與一般生活情境，適用對象與處理程序不同。",
-    "relatedNote": "8-28",
+    "relatedNote": "8-s7.3",
     "relatedChapters": [],
     "src": "assets/ch08_28.jpg",
     "status": "built-in",
@@ -3260,7 +3278,7 @@
       "保密"
     ],
     "summary": "疑似校園性別事件應立即保護與通報，交由法定權責機制調查處理。",
-    "relatedNote": "8-29",
+    "relatedNote": "8-s7.5",
     "relatedChapters": [],
     "src": "assets/ch08_29.jpg",
     "status": "built-in",
@@ -3283,7 +3301,7 @@
       "多元家庭"
     ],
     "summary": "以多元繪本結合 4F 提問，促進身體自主、家庭多樣性及反刻板印象教育。",
-    "relatedNote": "8-30",
+    "relatedNote": "8-s7.7",
     "relatedChapters": [],
     "src": "assets/ch08_30.jpg",
     "status": "built-in",
@@ -3305,7 +3323,7 @@
       "跨概念整合"
     ],
     "summary": "第八章串聯自我、性別、遊戲、同儕、親職、攻擊行為與校園保護。",
-    "relatedNote": "8-31",
+    "relatedNote": "8-s8.2",
     "relatedChapters": [],
     "src": "assets/ch08_31.jpg",
     "status": "built-in",
