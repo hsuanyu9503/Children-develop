@@ -2952,7 +2952,10 @@
     "mime": "image/jpeg",
     "thumb": "assets/thumbs/ch08_15.webp",
     "full": "assets/full/ch08_15.webp",
-    "bytes": 403684
+    "bytes": 403684,
+    "relatedNotes": [
+      "8-37"
+    ]
   },
   {
     "id": "img-8-16",
