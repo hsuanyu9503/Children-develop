@@ -2089,7 +2089,7 @@
       "胼胝體"
     ],
     "summary": "兒童期早期的神經成熟仍在持續，腦部大小與功能成熟不能畫上等號。",
-    "relatedNote": "7-01",
+    "relatedNote": "7-s1.1",
     "relatedChapters": [
       "3-4",
       "2"
@@ -2104,7 +2104,10 @@
     ],
     "thumb": "assets/thumbs/ch07_01.webp",
     "full": "assets/full/ch07_01.webp",
-    "bytes": 325656
+    "bytes": 325656,
+    "relatedNotes": [
+      "7-s1.2"
+    ]
   },
   {
     "id": "img-7-02",
@@ -2123,7 +2126,7 @@
       "繪畫"
     ],
     "summary": "兒童期早期大肌肉與小肌肉動作持續精緻化，逐漸展現偏手性及象徵性繪畫。",
-    "relatedNote": "7-02",
+    "relatedNote": "7-s1.3",
     "relatedChapters": [
       "3-4"
     ],
@@ -2136,7 +2139,10 @@
     ],
     "thumb": "assets/thumbs/ch07_02.webp",
     "full": "assets/full/ch07_02.webp",
-    "bytes": 362638
+    "bytes": 362638,
+    "relatedNotes": [
+      "7-s1.4"
+    ]
   },
   {
     "id": "img-7-03",
@@ -2154,7 +2160,7 @@
       "符號表徵"
     ],
     "summary": "皮亞傑以認知結構的質性變化解釋兒童如何由感覺動作進展至抽象思考。",
-    "relatedNote": "7-03",
+    "relatedNote": "7-s2.1",
     "relatedChapters": [
       "2"
     ],
@@ -2186,7 +2192,7 @@
       "空間理解"
     ],
     "summary": "前運思期不只是「能力不足」，兒童已能使用符號、初步分類並探索因果及空間關係。",
-    "relatedNote": "7-04",
+    "relatedNote": "7-s2.2",
     "relatedChapters": [
       "2",
       "5"
@@ -2200,7 +2206,10 @@
     ],
     "thumb": "assets/thumbs/ch07_04.webp",
     "full": "assets/full/ch07_04.webp",
-    "bytes": 384490
+    "bytes": 384490,
+    "relatedNotes": [
+      "7-s2.3"
+    ]
   },
   {
     "id": "img-7-05",
@@ -2218,7 +2227,7 @@
       "他人信念"
     ],
     "summary": "數目理解、同理心與心智理論在學前階段持續發展，並非具備其中一項就表示其他能力成熟。",
-    "relatedNote": "7-05",
+    "relatedNote": "7-s2.4",
     "relatedChapters": [
       "2",
       "6"
@@ -2232,7 +2241,10 @@
     ],
     "thumb": "assets/thumbs/ch07_05.webp",
     "full": "assets/full/ch07_05.webp",
-    "bytes": 374648
+    "bytes": 374648,
+    "relatedNotes": [
+      "7-s2.5"
+    ]
   },
   {
     "id": "img-7-06",
@@ -2252,7 +2264,7 @@
       "表象真實"
     ],
     "summary": "皮亞傑用多項典型特徵描述前運思期的推理侷限，應依任務表現辨識，而非貼標籤。",
-    "relatedNote": "7-06",
+    "relatedNote": "7-s3.1",
     "relatedChapters": [
       "2"
     ],
@@ -2284,7 +2296,7 @@
       "自我中心"
     ],
     "summary": "同一個錯誤答案可能源於不同思考困難，辨識概念時要看兒童採用的推理線索。",
-    "relatedNote": "7-07",
+    "relatedNote": "7-s3.2",
     "relatedChapters": [
       "2"
     ],
@@ -2316,7 +2328,7 @@
       "倒水"
     ],
     "summary": "守恆是理解在沒有增加或減少的情況下，外形或排列改變不一定改變原有的量。",
-    "relatedNote": "7-08",
+    "relatedNote": "7-s3.3",
     "relatedChapters": [
       "2"
     ],
@@ -2351,7 +2363,7 @@
       "容量"
     ],
     "summary": "不同守恆能力可透過不同材料及轉換檢驗，需先確保起點確實等量。",
-    "relatedNote": "7-09",
+    "relatedNote": "7-s3.4",
     "relatedChapters": [
       "2"
     ],
@@ -2384,7 +2396,7 @@
       "體積"
     ],
     "summary": "教材依指定守恆項目討論發展先後，考試作答須忠於題目給定的四項，而非套用完整七類順序。",
-    "relatedNote": "7-10",
+    "relatedNote": "7-s3.5",
     "relatedChapters": [
       "2"
     ],
@@ -2416,7 +2428,7 @@
       "自我中心"
     ],
     "summary": "前運思期兒童在抽象觀點取替任務上可能受限，熟悉而具體的情境卻可能展現較佳能力。",
-    "relatedNote": "7-11",
+    "relatedNote": "7-s4.1",
     "relatedChapters": [
       "2",
       "6"
@@ -2430,7 +2442,10 @@
     ],
     "thumb": "assets/thumbs/ch07_11.webp",
     "full": "assets/full/ch07_11.webp",
-    "bytes": 354728
+    "bytes": 354728,
+    "relatedNotes": [
+      "7-s4.2"
+    ]
   },
   {
     "id": "img-7-12",
@@ -2449,7 +2464,7 @@
       "理論反思"
     ],
     "summary": "橫跨式推理、泛靈論等是典型描述，但後續研究也凸顯情境與任務要求的重要。",
-    "relatedNote": "7-12",
+    "relatedNote": "7-s4.3",
     "relatedChapters": [
       "2"
     ],
@@ -2462,7 +2477,10 @@
     ],
     "thumb": "assets/thumbs/ch07_12.webp",
     "full": "assets/full/ch07_12.webp",
-    "bytes": 380168
+    "bytes": 380168,
+    "relatedNotes": [
+      "7-s4.4"
+    ]
   },
   {
     "id": "img-7-13",
@@ -2481,7 +2499,7 @@
       "語言發展"
     ],
     "summary": "兒童在三至六歲持續累積詞彙、語法規則與情境溝通能力。",
-    "relatedNote": "7-13",
+    "relatedNote": "7-s5.1",
     "relatedChapters": [
       "5"
     ],
@@ -2494,7 +2512,10 @@
     ],
     "thumb": "assets/thumbs/ch07_13.webp",
     "full": "assets/full/ch07_13.webp",
-    "bytes": 370082
+    "bytes": 370082,
+    "relatedNotes": [
+      "7-s5.2"
+    ]
   },
   {
     "id": "img-7-14",
@@ -2514,7 +2535,7 @@
       "語義提攜"
     ],
     "summary": "兒童語言學習不只靠記詞，也依賴成人回應、對規則的覺察與不同線索的推理。",
-    "relatedNote": "7-14",
+    "relatedNote": "7-s5.3",
     "relatedChapters": [
       "5"
     ],
@@ -2527,7 +2548,10 @@
     ],
     "thumb": "assets/thumbs/ch07_14.webp",
     "full": "assets/full/ch07_14.webp",
-    "bytes": 391118
+    "bytes": 391118,
+    "relatedNotes": [
+      "7-s5.4"
+    ]
   },
   {
     "id": "img-7-15",
@@ -2546,7 +2570,7 @@
       "自我調節"
     ],
     "summary": "兒童對自己說話可能承擔計畫、引導與調節的功能；不同學者解讀並不相同。",
-    "relatedNote": "7-15",
+    "relatedNote": "7-s5.5",
     "relatedChapters": [
       "2",
       "5",
@@ -2562,7 +2586,10 @@
     ],
     "thumb": "assets/thumbs/ch07_15.webp",
     "full": "assets/full/ch07_15.webp",
-    "bytes": 379118
+    "bytes": 379118,
+    "relatedNotes": [
+      "7-s5.6"
+    ]
   },
   {
     "id": "img-7-16",
@@ -2581,7 +2608,7 @@
       "Head Start"
     ],
     "summary": "閱讀、社會互動、運動及適切補償教育能提供多元學習經驗，但效果依情境與支持持續性而異。",
-    "relatedNote": "7-16",
+    "relatedNote": "7-s6.1",
     "relatedChapters": [
       "5",
       "6"
@@ -2595,7 +2622,11 @@
     ],
     "thumb": "assets/thumbs/ch07_16.webp",
     "full": "assets/full/ch07_16.webp",
-    "bytes": 402306
+    "bytes": 402306,
+    "relatedNotes": [
+      "7-s6.2",
+      "7-s6.3"
+    ]
   },
   {
     "id": "img-8-01",
