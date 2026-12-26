@@ -7093,6 +7093,9 @@
     "filename": "9-1_113國民小學_學習者發展與適性輔導(試題本)_正卷_浮水印(1).pdf",
     "assignment": "已依文字筆記考點對照；逐選項解析為自編，待複核",
     "explanationLevel": "full",
+    "relatedNotes": [
+      "7-s3.3"
+    ],
     "analysis": {
       "concept": "可逆性",
       "items": {
@@ -8973,6 +8976,7 @@
   {
     "id": "115-MC-04",
     "chapter": "5",
+    "noteId": "",
     "type": "past",
     "source": "歷屆教師資格考試",
     "year": "115年",
@@ -9609,7 +9613,8 @@
     "filename": "115_國民小學_學習者發展與適性輔導(試題本)_公布用(1).pdf",
     "assignment": "已依文字筆記考點對照；逐選項解析為自編，待複核",
     "relatedNotes": [
-      "7-s2.1"
+      "7-s2.1",
+      "7-s4.4"
     ],
     "relatedChapters": [
       "7"
