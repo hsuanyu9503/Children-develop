@@ -381,6 +381,18 @@ html:not([data-theme="dark"]) .chip.active{background:#8a5bad;border-color:#8a5b
 html:not([data-theme="dark"]) .note-trap :is(b,strong){color:#96580f}html:not([data-theme="dark"]) :is(.btn.danger,.tag.red){color:#b04458}
 html:not([data-theme="dark"]) .chapter-card:nth-child(4n+1) .chap-num{color:#a8517a}html:not([data-theme="dark"]) .chapter-card:nth-child(4n+2) .chap-num{color:#3f719c}html:not([data-theme="dark"]) .chapter-card:nth-child(4n+3) .chap-num{color:#7553a8}html:not([data-theme="dark"]) .chapter-card:nth-child(4n+4) .chap-num{color:#2f7a61}
 @media(max-width:600px){.rich-body,.rich-intro.rich-body,.rich-source.rich-body,.note-card .details{font-size:calc(15px*var(--fs))}}
+/* 平板直向（有側邊欄）配大字級：減少欄數，避免文字被截斷或斷得太碎。 */
+@media(min-width:801px) and (max-width:960px){
+.gallery-chapter-title{flex-wrap:wrap;gap:10px 16px}.gallery-chapter-title h2{flex:1 1 100%}
+html:is([data-size=l],[data-size=xl]):not([data-focus]) .choice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html:is([data-size=l],[data-size=xl]):not([data-focus]) .quiz-config:has(#qMode){grid-template-columns:repeat(2,minmax(0,1fr))}
+html:is([data-size=l],[data-size=xl]):not([data-focus]) .form-field:has(#qMode){grid-column:1/-1}
+html[data-size=xl]:not([data-focus]) .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+html:is([data-size=l],[data-size=xl]):not([data-focus]) .chap-grid{grid-template-columns:1fr}
+}
+.ans-table tr>:last-child:nth-child(3){width:42%}
+@media(max-width:400px){.ans-table th.nb{word-break:normal;overflow-wrap:anywhere}}
+dd,.source-mini,.infostrip,.page-sub,.desc,.note-trap,.about-list dd{text-wrap:pretty}.gallery-foot small{text-wrap:balance}
 /* 馬卡龍柔和版：色相不變，降低大面積底色的亮度與彩度，文字加深。 */
 [data-tone=candy]{--bg:#f6f0f6;--surface:#fdfafc;--surface2:#f6edf4;--surface3:#ecf3f3;--ink:#443955;--muted:#655a72;--line:#e8dce8;--accent:#a06cba;--accent-deep:#75489a;--accent-soft:#eee3f6;--redsoft:#f8e6eb;--shadow:0 6px 20px rgba(120,95,135,.07)}
 [data-tone=candy] body{background:var(--bg)}[data-tone=candy] :is(.sidebar,.topbar){background:#faf5f9;border-color:var(--line)}
@@ -422,7 +434,7 @@ html:not([data-theme="dark"]) .chapter-card:nth-child(4n+1) .chap-num{color:#a85
   <div class="top-actions"><button id="lookBtn" class="icon-btn" data-act="look" aria-label="閱讀設定：字級、配色與專注閱讀">Aa</button><button id="themeToggle" class="icon-btn" aria-label="切換深淺色">◐</button></div>
 </header>
 <main id="page" tabindex="-1" aria-live="polite"></main>
-<footer class="foot"><span>兒童發展複習站 v2.40.0</span><span>依課堂教材、教檢與教甄試題整理</span></footer>
+<footer class="foot"><span>兒童發展複習站 v2.40.1</span><span>依課堂教材、教檢與教甄試題整理</span></footer>
 </div></div>
 <div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
 <script>
@@ -485,7 +497,7 @@ function setTheme(x,shouldSave=true){saved.theme=x;document.documentElement.data
 // 閱讀設定只影響畫面，另存一個鍵，不寫進學習紀錄。
 const LOOK_KEY='childdev-look-v1',SIZES={m:1.07,l:1.2,xl:1.35};
 const look=(()=>{let x={};try{x=JSON.parse(localStorage.getItem(LOOK_KEY))||{}}catch{}return {size:SIZES[x.size]?x.size:'m',focus:x.focus===true}})();
-function applyLook(){const d=document.documentElement,dark=saved.theme==='dark';d.style.setProperty('--fs',SIZES[look.size]);d.dataset.tone=dark?'dark':'candy';d.toggleAttribute('data-focus',look.focus);document.querySelector('meta[name="theme-color"]').content=dark?'#30283d':'#faf5f9'}
+function applyLook(){const d=document.documentElement,dark=saved.theme==='dark';d.style.setProperty('--fs',SIZES[look.size]);d.dataset.size=look.size;d.dataset.tone=dark?'dark':'candy';d.toggleAttribute('data-focus',look.focus);document.querySelector('meta[name="theme-color"]').content=dark?'#30283d':'#faf5f9'}
 // 改變字級後，讓原本讀到的那一段留在原位。
 function setLook(k,v){const top=[...$('page').querySelectorAll('p,li,tr,h2,h3,.q-stem,.option')].find(x=>x.getBoundingClientRect().top>=75),y=top?.getBoundingClientRect().top;
  if(k==='tone')setTheme(v==='dark'?'dark':'light');else look[k]=k==='focus'?v==='on':v;
