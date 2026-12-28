@@ -505,7 +505,7 @@ function setLook(k,v){const top=[...$('page').querySelectorAll('p,li,tr,h2,h3,.q
 function openLook(v){const seg=(k,now,o)=>`<div class="look-seg">${o.map(([x,t])=>`<button class="chip ${x===now?'active':''}" aria-pressed="${x===now}" data-act="setLook" data-v="${k}:${x}">${t}</button>`).join('')}</div>`;
  $('modalRoot').innerHTML=`<div class="modal-back look-back" data-act="closeModal"><div class="modal-card look-card" role="dialog" aria-modal="true" aria-label="閱讀設定"><div class="card-top"><h3>閱讀設定</h3><button class="icon-btn" data-act="closeModal" aria-label="關閉">×</button></div>
 <div class="look-row"><strong>字級</strong>${seg('size',look.size,[['m','標準'],['l','大'],['xl','特大']])}</div>
-<div class="look-row"><strong>配色</strong>${seg('tone',saved.theme==='dark'?'dark':'candy',[['candy','馬卡龍'],['dark','深色']])}</div>
+<div class="look-row"><strong>配色</strong>${seg('tone',saved.theme==='dark'?'dark':'candy',[['candy','淺色'],['dark','深色']])}</div>
 <div class="look-row"><strong>專注閱讀</strong>${seg('focus',look.focus?'on':'off',[['off','關閉'],['on','開啟']])}<small>收起側邊欄與標籤，內容置中。要換頁時按左上角 ☰。</small></div></div></div>`;
  if(v!==undefined)[...document.querySelectorAll('.look-seg .chip')].find(b=>b.dataset.v.endsWith(':'+v))?.focus({preventScroll:true})}
 setTheme(saved.theme||'light',false);applyLook();
@@ -677,7 +677,7 @@ function essayView(){const items=eligibleEssays();return `${pageHead('WRITTEN PR
 function settings(){const total=Object.values(saved.attempts).flat().length;return `${pageHead('PREFERENCES','資料與設定','學習紀錄只存在這台裝置的瀏覽器，不會自動同步到其他裝置。')}
 <div class="card"><div class="setting-item"><div><strong>匯出備份</strong><p>包含已讀、作答、收藏與申論草稿。換裝置或清除瀏覽器資料前，請先匯出。</p></div><button class="btn" data-act="export">匯出 ↓</button></div>
 <div class="setting-item"><div><strong>匯入備份</strong><p>選擇先前匯出的檔案。匯入後會取代這台裝置目前的紀錄。</p></div><div><button class="btn" data-act="import">匯入 ↑</button><input type="file" accept="application/json,.json" id="importFile" class="file-input"></div></div>
-<div class="setting-item"><div><strong>閱讀設定</strong><p>調整字級、配色（馬卡龍、深色）與專注閱讀。每一頁右上角的「Aa」也能打開。</p></div><button class="btn" data-act="look">調整</button></div>
+<div class="setting-item"><div><strong>閱讀設定</strong><p>調整字級、配色（淺色、深色）與專注閱讀。每一頁右上角的「Aa」也能打開。</p></div><button class="btn" data-act="look">調整</button></div>
 ${canOffline?'<div class="setting-item"><div><strong>離線圖片</strong><p id="offlineInfo">正在讀取…</p></div><button class="btn" data-act="clearOffline" disabled>清除圖片</button></div>':''}
 <div class="setting-item"><div><strong>清除學習紀錄</strong><p>刪除已讀、作答、收藏與申論草稿，無法復原；離線圖片不受影響。</p></div><button class="btn danger" data-act="clear">清除紀錄</button></div></div>
 <div class="section-head"><h2>資料說明</h2></div><div class="card about-list"><dl><dt>筆記</dt><dd>共 ${N.length} 則。第一至六章依課堂教材與圖卡整理；第七至十二章為 Notion 完整筆記。標示「站內補充」的小節和延伸考點為自編，待複核。</dd><dt>圖卡</dt><dd>第一至九章共 ${G.filter(x=>x.src).length} 張；第十至十二章還沒完成。</dd><dt>教檢題</dt><dd>選擇題 ${ofType(Q,'past')} 題、申論與綜合題 ${E.length} 題。選擇題答案已和官方公布的答案核對，題目文字尚待逐題校對。</dd><dt>教甄題</dt><dd>國小教師甄試 110–115 年，共 ${ofType(Q,'teacher').toLocaleString()} 題。答案依各縣市公布；題目文字由試卷檔擷取，待複核。</dd><dt>自編題</dt><dd>${ofType(Q,'course')} 題，依第一至七章內容編寫。</dd><dt>解析</dt><dd>選擇題解析、申論思考方向與參考答案為本站自編，待複核，不是官方詳解。</dd><dt>法規</dt><dd>通報、性平、霸凌與特教等規定可能修正，考前請查現行條文。</dd></dl></div>`}
