@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-Hant"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#fff1f6">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf5f9">
 <title>兒童發展複習站</title>
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="兒童發展複習站">
@@ -381,17 +381,20 @@ html:not([data-theme="dark"]) .chip.active{background:#8a5bad;border-color:#8a5b
 html:not([data-theme="dark"]) .note-trap :is(b,strong){color:#96580f}html:not([data-theme="dark"]) :is(.btn.danger,.tag.red){color:#b04458}
 html:not([data-theme="dark"]) .chapter-card:nth-child(4n+1) .chap-num{color:#a8517a}html:not([data-theme="dark"]) .chapter-card:nth-child(4n+2) .chap-num{color:#3f719c}html:not([data-theme="dark"]) .chapter-card:nth-child(4n+3) .chap-num{color:#7553a8}html:not([data-theme="dark"]) .chapter-card:nth-child(4n+4) .chap-num{color:#2f7a61}
 @media(max-width:600px){.rich-body,.rich-intro.rich-body,.rich-source.rich-body,.note-card .details{font-size:calc(15px*var(--fs))}}
-/* 米色：降低亮度與彩度。 */
-[data-tone=paper]{--bg:#f5efe3;--surface:#fcf8ef;--surface2:#f4ecdd;--surface3:#eceee2;--ink:#453d38;--muted:#6b6058;--line:#e5dac8;--accent:#8a6a99;--accent-deep:#6d4d7c;--accent-soft:#ece2ea;--redsoft:#f6e6de;--shadow:0 6px 18px rgba(110,90,60,.07)}
-[data-tone=paper] body{background:var(--bg)}[data-tone=paper] :is(.sidebar,.topbar){background:#f9f3e8;border-color:var(--line)}
-[data-tone=paper] :is(.side-tag,.nav-item:hover){background:var(--surface2);border-color:var(--line);color:var(--ink)}[data-tone=paper] .nav-item.active{background:var(--accent-soft);color:var(--accent-deep)}
-[data-tone=paper] .hero{background:#eee3d9;border-color:var(--line);box-shadow:none;color:var(--ink)}[data-tone=paper] :is(.hero p,.hero-kicker){color:var(--muted)}[data-tone=paper] .hero:before{opacity:.35}
-[data-tone=paper] .stats .stat:nth-child(n),[data-tone=paper] .chap-grid .chapter-card:nth-child(n){background:var(--surface);border-color:var(--line)}
-[data-tone=paper] :is(.btn:not(.primary),.filter-select,.search-input,.form-field select,.form-field input,textarea){background:#fffbf3;border-color:#dfd2be;color:var(--accent-deep)}[data-tone=paper] :is(.search-input,.form-field select,textarea){color:var(--ink)}
-[data-tone=paper] :is(.btn.primary,.chip.active){background:#80608f;border-color:#80608f;color:#fff}
-[data-tone=paper] .chapter-choice:nth-child(n),[data-tone=paper] .option{background:#fffbf3;border-color:var(--line)}[data-tone=paper] .chapter-choice.checked:nth-child(n){background:var(--accent-soft);border-color:#a68ab3}
-[data-tone=paper] .option.good{background:#e6efe0;border-color:#6f9f7c}[data-tone=paper] .option.bad{background:#f6e3dc;border-color:#c98476}[data-tone=paper] .answerbox{background:var(--surface2)}
-[data-tone=paper] :is(.gallery-chapter-title,.img-cover){background:var(--surface2)!important}
+/* 馬卡龍柔和版：色相不變，降低大面積底色的亮度與彩度，文字加深。 */
+[data-tone=candy]{--bg:#f6f0f6;--surface:#fdfafc;--surface2:#f6edf4;--surface3:#ecf3f3;--ink:#443955;--muted:#655a72;--line:#e8dce8;--accent:#a06cba;--accent-deep:#75489a;--accent-soft:#eee3f6;--redsoft:#f8e6eb;--shadow:0 6px 20px rgba(120,95,135,.07)}
+[data-tone=candy] body{background:var(--bg)}[data-tone=candy] :is(.sidebar,.topbar){background:#faf5f9;border-color:var(--line)}
+[data-tone=candy] .side-tag{background:linear-gradient(100deg,#f8ebd8,#f5e1ea);border-color:#ecd9e2;color:#7d5272}[data-tone=candy] .nav-item.active{background:#ece0f5}[data-tone=candy] .nav-item:hover:not(.active){background:#f5eaf2}
+[data-tone=candy] .hero{background:linear-gradient(115deg,#f3cfdb 0%,#dccbee 52%,#bfe0db 100%);border-color:#e0cdea;box-shadow:none;color:#443955}[data-tone=candy] :is(.hero p,.hero-kicker){color:#574a68}[data-tone=candy] .hero:before{opacity:.5}
+[data-tone=candy] :is(.stats .stat,.chapter-card):nth-child(4n+1){background:#f9ebf0}[data-tone=candy] :is(.stats .stat,.chapter-card):nth-child(4n+2){background:#e9f1f8}[data-tone=candy] :is(.stats .stat,.chapter-card):nth-child(4n+3){background:#efe8f7}[data-tone=candy] :is(.stats .stat,.chapter-card):nth-child(4n+4){background:#e8f4ee}
+[data-tone=candy] .chapter-card .chap-num{background:#fdfafc}
+[data-tone=candy] .btn:not(.primary):not(.danger){background:#fcf7fb;border-color:#e4d4e3;color:#6a4a82}
+[data-tone=candy] :is(.btn.primary,.chip.active){background:#8a5bad;border-color:#8a5bad;color:#fff}
+[data-tone=candy] .chapter-choice:nth-child(n){background:#fbf6fa;border-color:var(--line)}[data-tone=candy] .chapter-choice.checked:nth-child(n){background:#eee3f6;border-color:#b896ca;box-shadow:none}
+[data-tone=candy] .option{background:#fcf8fb;border-color:#e6d8e6}[data-tone=candy] .option.good{background:#e4f3eb;border-color:#6fb598}[data-tone=candy] .option.bad{background:#f8e4e9;border-color:#d995a6}
+[data-tone=candy] .answerbox{background:#f5eef8;border-color:#e0d0ea}[data-tone=candy] .answerbox.good{background:#eaf5ef;border-color:#8fc4ac}[data-tone=candy] .answerbox.bad{background:#f8ecf0;border-color:#dfadb9}
+[data-tone=candy] .gallery-chapter-title{background:linear-gradient(110deg,#f5e3ea,#e9e2f5 55%,#dfecf3)}[data-tone=candy] .gallery-card .img-cover{background:#f1eaf4}
+[data-tone=candy] .rich-body tbody tr:nth-child(even){background:#f9f3f8}[data-tone=candy] .rich-body th{background:#f0e6f3}
 </style>
 </head><body>
 <div class="shell">
@@ -481,16 +484,16 @@ function toast(t){const n=document.createElement('div');n.className='toast';n.te
 function setTheme(x,shouldSave=true){saved.theme=x;document.documentElement.dataset.theme=x;$('themeToggle').textContent=x==='dark'?'☼':'◐';if(shouldSave)applyLook();if(shouldSave)persist()}
 // 閱讀設定只影響畫面，另存一個鍵，不寫進學習紀錄。
 const LOOK_KEY='childdev-look-v1',SIZES={m:1.07,l:1.2,xl:1.35};
-const look=(()=>{let x={};try{x=JSON.parse(localStorage.getItem(LOOK_KEY))||{}}catch{}return {size:SIZES[x.size]?x.size:'m',tone:x.tone==='paper'?'paper':'candy',focus:x.focus===true}})();
-function applyLook(){const d=document.documentElement,dark=saved.theme==='dark';d.style.setProperty('--fs',SIZES[look.size]);d.dataset.tone=dark?'dark':look.tone;d.toggleAttribute('data-focus',look.focus);document.querySelector('meta[name="theme-color"]').content=dark?'#30283d':look.tone==='paper'?'#f7f1e6':'#fff1f6'}
+const look=(()=>{let x={};try{x=JSON.parse(localStorage.getItem(LOOK_KEY))||{}}catch{}return {size:SIZES[x.size]?x.size:'m',focus:x.focus===true}})();
+function applyLook(){const d=document.documentElement,dark=saved.theme==='dark';d.style.setProperty('--fs',SIZES[look.size]);d.dataset.tone=dark?'dark':'candy';d.toggleAttribute('data-focus',look.focus);document.querySelector('meta[name="theme-color"]').content=dark?'#30283d':'#faf5f9'}
 // 改變字級後，讓原本讀到的那一段留在原位。
 function setLook(k,v){const top=[...$('page').querySelectorAll('p,li,tr,h2,h3,.q-stem,.option')].find(x=>x.getBoundingClientRect().top>=75),y=top?.getBoundingClientRect().top;
- if(k==='tone'){look.tone=v==='paper'?'paper':v==='candy'?'candy':look.tone;setTheme(v==='dark'?'dark':'light')}else look[k]=k==='focus'?v==='on':v;
+ if(k==='tone')setTheme(v==='dark'?'dark':'light');else look[k]=k==='focus'?v==='on':v;
  try{localStorage.setItem(LOOK_KEY,JSON.stringify(look))}catch{}applyLook();window.dispatchEvent(new Event('resize'));if(top&&scrollY>0)window.scrollBy({top:top.getBoundingClientRect().top-y,behavior:'instant'});openLook(v)}
 function openLook(v){const seg=(k,now,o)=>`<div class="look-seg">${o.map(([x,t])=>`<button class="chip ${x===now?'active':''}" aria-pressed="${x===now}" data-act="setLook" data-v="${k}:${x}">${t}</button>`).join('')}</div>`;
  $('modalRoot').innerHTML=`<div class="modal-back look-back" data-act="closeModal"><div class="modal-card look-card" role="dialog" aria-modal="true" aria-label="閱讀設定"><div class="card-top"><h3>閱讀設定</h3><button class="icon-btn" data-act="closeModal" aria-label="關閉">×</button></div>
 <div class="look-row"><strong>字級</strong>${seg('size',look.size,[['m','標準'],['l','大'],['xl','特大']])}</div>
-<div class="look-row"><strong>配色</strong>${seg('tone',saved.theme==='dark'?'dark':look.tone,[['candy','馬卡龍'],['paper','米色'],['dark','深色']])}</div>
+<div class="look-row"><strong>配色</strong>${seg('tone',saved.theme==='dark'?'dark':'candy',[['candy','馬卡龍'],['dark','深色']])}</div>
 <div class="look-row"><strong>專注閱讀</strong>${seg('focus',look.focus?'on':'off',[['off','關閉'],['on','開啟']])}<small>收起側邊欄與標籤，內容置中。要換頁時按左上角 ☰。</small></div></div></div>`;
  if(v!==undefined)[...document.querySelectorAll('.look-seg .chip')].find(b=>b.dataset.v.endsWith(':'+v))?.focus({preventScroll:true})}
 setTheme(saved.theme||'light',false);applyLook();
@@ -662,7 +665,7 @@ function essayView(){const items=eligibleEssays();return `${pageHead('WRITTEN PR
 function settings(){const total=Object.values(saved.attempts).flat().length;return `${pageHead('PREFERENCES','資料與設定','學習紀錄只存在這台裝置的瀏覽器，不會自動同步到其他裝置。')}
 <div class="card"><div class="setting-item"><div><strong>匯出備份</strong><p>包含已讀、作答、收藏與申論草稿。換裝置或清除瀏覽器資料前，請先匯出。</p></div><button class="btn" data-act="export">匯出 ↓</button></div>
 <div class="setting-item"><div><strong>匯入備份</strong><p>選擇先前匯出的檔案。匯入後會取代這台裝置目前的紀錄。</p></div><div><button class="btn" data-act="import">匯入 ↑</button><input type="file" accept="application/json,.json" id="importFile" class="file-input"></div></div>
-<div class="setting-item"><div><strong>閱讀設定</strong><p>調整字級、配色（馬卡龍、米色、深色）與專注閱讀。每一頁右上角的「Aa」也能打開。</p></div><button class="btn" data-act="look">調整</button></div>
+<div class="setting-item"><div><strong>閱讀設定</strong><p>調整字級、配色（馬卡龍、深色）與專注閱讀。每一頁右上角的「Aa」也能打開。</p></div><button class="btn" data-act="look">調整</button></div>
 ${canOffline?'<div class="setting-item"><div><strong>離線圖片</strong><p id="offlineInfo">正在讀取…</p></div><button class="btn" data-act="clearOffline" disabled>清除圖片</button></div>':''}
 <div class="setting-item"><div><strong>清除學習紀錄</strong><p>刪除已讀、作答、收藏與申論草稿，無法復原；離線圖片不受影響。</p></div><button class="btn danger" data-act="clear">清除紀錄</button></div></div>
 <div class="section-head"><h2>資料說明</h2></div><div class="card about-list"><dl><dt>筆記</dt><dd>共 ${N.length} 則。第一至六章依課堂教材與圖卡整理；第七至十二章為 Notion 完整筆記。標示「站內補充」的小節和延伸考點為自編，待複核。</dd><dt>圖卡</dt><dd>第一至九章共 ${G.filter(x=>x.src).length} 張；第十至十二章還沒完成。</dd><dt>教檢題</dt><dd>選擇題 ${ofType(Q,'past')} 題、申論與綜合題 ${E.length} 題。選擇題答案已和官方公布的答案核對，題目文字尚待逐題校對。</dd><dt>教甄題</dt><dd>國小教師甄試 110–115 年，共 ${ofType(Q,'teacher').toLocaleString()} 題。答案依各縣市公布；題目文字由試卷檔擷取，待複核。</dd><dt>自編題</dt><dd>${ofType(Q,'course')} 題，依第一至七章內容編寫。</dd><dt>解析</dt><dd>選擇題解析、申論思考方向與參考答案為本站自編，待複核，不是官方詳解。</dd><dt>法規</dt><dd>通報、性平、霸凌與特教等規定可能修正，考前請查現行條文。</dd></dl></div>`}
