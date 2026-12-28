@@ -1,6 +1,8 @@
 <!doctype html><html lang="zh-Hant"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#fff1f6">
-<title>兒童發展｜教檢與教甄複習網站</title>
+<title>兒童發展複習站</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="兒童發展複習站">
 <meta name="description" content="兒童發展第一至十二章文字筆記、142 張圖卡、教檢與教甄題庫、自選章節練習、錯題本與申論練習。">
 <style>:root{--bg:#f5f8f6;--surface:#fff;--surface2:#f1f6f3;--surface3:#e9f2ed;--ink:#22372f;--muted:#788a80;--line:#e3ebe6;--accent:#29806b;--accent-deep:#175c4e;--accent-soft:#e5f4ed;--gold:#c49a49;--red:#cb625b;--redsoft:#fff0ee;--shadow:0 8px 30px rgba(18,60,44,.055);--radius:18px}
 [data-theme="dark"]{--bg:#141e1b;--surface:#1c2925;--surface2:#233630;--surface3:#2d443a;--ink:#e5f2ea;--muted:#9caf9f;--line:#35483d;--accent:#66c9a7;--accent-deep:#4bb58f;--accent-soft:#254638;--gold:#dfb36a;--red:#ed8b7c;--redsoft:#3f302c;--shadow:none}
@@ -358,11 +360,12 @@ p,li,.option,.note-bullet{text-wrap:pretty}
 @media(min-width:641px){.quiz-config:has(#qMode){grid-template-columns:minmax(0,.8fr) minmax(0,.7fr) minmax(0,1.3fr)}}
 @media(min-width:1151px){.choice-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:1151px) and (max-width:1240px){.tabs{gap:5px}.tabs .chip{padding-left:10px;padding-right:10px}}
+.brand-logo{background:none;overflow:hidden;flex:none;border-radius:11px}.brand-logo svg{display:block;width:100%;height:100%}.brand-name strong{font-size:16.5px;letter-spacing:.3px;white-space:nowrap}
 </style>
 </head><body>
 <div class="shell">
 <aside class="sidebar" id="sidebar">
-  <div class="brand"><div class="brand-logo">育</div><div class="brand-name"><strong>兒童發展</strong><small>STUDY SPACE</small></div><button id="navClose" class="icon-btn sidebar-close" aria-label="關閉選單">×</button></div>
+  <div class="brand"><div class="brand-logo"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="ibg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7a8c0"/><stop offset="1" stop-color="#ab9cea"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#ibg)"/><path d="M256 128V170" stroke="#3f9d7c" stroke-width="18" stroke-linecap="round"/><path d="M256 128C209.8 128 172 98.3 172 62C209.8 62 256 98.3 256 128Z" fill="#8fe0bd"/><path d="M256 128C302.2 128 340 98.3 340 62C302.2 62 256 98.3 256 128Z" fill="#5fc79c"/><circle cx="256" cy="252" r="104" fill="#ffe6d2"/><circle cx="218" cy="250" r="13" fill="#594a66"/><circle cx="294" cy="250" r="13" fill="#594a66"/><path d="M230 282Q256 308 282 282" fill="none" stroke="#594a66" stroke-width="11" stroke-linecap="round"/><circle cx="190" cy="282" r="17" fill="#ffb3b8"/><circle cx="322" cy="282" r="17" fill="#ffb3b8"/><path d="M256 352C214 326 150 314 84 320V424C150 418 214 430 256 456C298 430 362 418 428 424V320C362 314 298 326 256 352Z" fill="#fff"/><path d="M256 352V456" stroke="#c9b9ee" stroke-width="12" stroke-linecap="round"/></svg></div><div class="brand-name"><strong>兒童發展複習站</strong><small>STUDY SPACE</small></div><button id="navClose" class="icon-btn sidebar-close" aria-label="關閉選單">×</button></div>
   <div class="side-tag"><span class="live-dot"></span> 十二章筆記・教檢與教甄</div>
   <div class="side-heading">學習空間</div>
   <nav id="sideNav" class="nav-list" aria-label="主要導覽">
@@ -385,7 +388,7 @@ p,li,.option,.note-bullet{text-wrap:pretty}
   <div class="top-actions"><button id="themeToggle" class="icon-btn" aria-label="切換深淺色">◐</button></div>
 </header>
 <main id="page" tabindex="-1" aria-live="polite"></main>
-<footer class="foot"><span>兒童發展 · 教檢與教甄複習 v2.38.2</span><span>依課堂教材、教檢與教甄試題整理</span></footer>
+<footer class="foot"><span>兒童發展複習站 v2.39.0</span><span>依課堂教材、教檢與教甄試題整理</span></footer>
 </div></div>
 <div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
 <script>
@@ -620,7 +623,7 @@ ${canOffline?'<div class="setting-item"><div><strong>離線圖片</strong><p id=
 <div class="section-head"><h2>資料說明</h2></div><div class="card about-list"><dl><dt>筆記</dt><dd>共 ${N.length} 則。第一至六章依課堂教材與圖卡整理；第七至十二章為 Notion 完整筆記。標示「站內補充」的小節和延伸考點為自編，待複核。</dd><dt>圖卡</dt><dd>第一至九章共 ${G.filter(x=>x.src).length} 張；第十至十二章還沒完成。</dd><dt>教檢題</dt><dd>選擇題 ${ofType(Q,'past')} 題、申論與綜合題 ${E.length} 題。選擇題答案已和官方公布的答案核對，題目文字尚待逐題校對。</dd><dt>教甄題</dt><dd>國小教師甄試 110–115 年，共 ${ofType(Q,'teacher').toLocaleString()} 題。答案依各縣市公布；題目文字由試卷檔擷取，待複核。</dd><dt>自編題</dt><dd>${ofType(Q,'course')} 題，依第一至七章內容編寫。</dd><dt>解析</dt><dd>選擇題解析、申論思考方向與參考答案為本站自編，待複核，不是官方詳解。</dd><dt>法規</dt><dd>通報、性平、霸凌與特教等規定可能修正，考前請查現行條文。</dd></dl></div>`}
 function markScroll(){const all=[...document.querySelectorAll('.rich-table-scroll,.ans-table')],over=s=>s.scrollWidth>s.clientWidth+1;all.forEach(s=>s.classList.remove('tight'));all.filter(s=>over(s)&&!s.querySelector('tr>:nth-child(4)')).forEach(s=>s.classList.add('tight'));const t=all.map(s=>[s,over(s)]);t.forEach(([s,v])=>s.classList.toggle('can-scroll',v))}
 addEventListener('resize',markScroll);document.addEventListener('toggle',markScroll,true);new MutationObserver(markScroll).observe($('page'),{childList:true});
-function render(){switch(state.page){case'dashboard':$('page').innerHTML=dashboard();break;case'notes':$('page').innerHTML=noteView();break;case'gallery':$('page').innerHTML=gallery();bindGalleryImages();break;case'quiz':$('page').innerHTML=renderQuiz();break;case'mistakes':$('page').innerHTML=mistakes();break;case'essays':$('page').innerHTML=essayView();break;case'settings':$('page').innerHTML=settings();refreshOffline();break}document.title=keyTitles[state.page]+'｜兒童發展複習網站';saveSession()}
+function render(){switch(state.page){case'dashboard':$('page').innerHTML=dashboard();break;case'notes':$('page').innerHTML=noteView();break;case'gallery':$('page').innerHTML=gallery();bindGalleryImages();break;case'quiz':$('page').innerHTML=renderQuiz();break;case'mistakes':$('page').innerHTML=mistakes();break;case'essays':$('page').innerHTML=essayView();break;case'settings':$('page').innerHTML=settings();refreshOffline();break}document.title=keyTitles[state.page]+'｜兒童發展複習站';saveSession()}
 function startQuiz(list){let arr=list||eligibleQuiz();if(!arr.length){toast('這個範圍目前沒有可練習的選擇題，請調整章節、延伸考點或考點主題。');return;}if(!list){for(let i=arr.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]];}arr=arr.slice(0,state.quizCount===999?arr.length:state.quizCount);}state.quiz=[...arr];state.quizSelected={};state.quizIdx=0;state.quizFinal=false;state.page='quiz';nav('quiz')}
 
 function finishQuiz(){if(!state.quiz)return;const num=Object.keys(state.quizSelected).length;if(state.quizMode==='mock'&&num<state.quiz.length&&!confirm(`還有 ${state.quiz.length-num} 題未作答，確定交卷？`))return;/* 逐題練習在作答當下已記錄 */if(state.quizMode==='mock')markAttempts();state.quizFinal=true;render()}
